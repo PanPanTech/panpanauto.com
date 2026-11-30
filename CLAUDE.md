@@ -47,7 +47,7 @@
 - 线上地址：apex `https://panpanauto.com` 和 `https://www.panpanauto.com` 都返回 200；canonical、sitemap 统一指向 apex（`site.url`）。`functions/_middleware.ts` 把 www 和 panpanauto.pages.dev 单跳 301 到 apex（预览子域不跳）。
 - `sitemap.xml`、`robots.txt` 由 `app/sitemap.ts`、`app/robots.ts` 生成；sitemap 路径来自 `lib/docs.ts` + `/`、`/contact/`、`/installations/`（共 19 个网址）
 - GA4：`G-9CEF3BK5R2`（媒体资源 563330295，账号 PanPanTech 414295528），代码在 `components/GoogleAnalytics.tsx`
-- 询盘表单：`components/InquiryForm.tsx` → `POST /api/inquiry/`（Pages Function `functions/api/inquiry.ts`，校验在 `lib/inquiry.ts`）。设置了 `INQUIRY_WEBHOOK_URL`（Pages secret）才会转发，否则**只写日志**。TODO：确认线上已配置该 secret，询盘能到销售邮箱 / CRM。
+- 询盘表单：`components/InquiryForm.tsx` → `POST /api/inquiry/`（Pages Function `functions/api/inquiry.ts`，校验和字段映射在 `lib/inquiry.ts`）。Function **服务器端**转发到 PanPanTech 统一询盘接口 `https://inquiry.panpantechnology.com/api/inquiries`（不带 Origin；写 Zoho CRM Leads + 飞书多维表格 + 飞书群通知，`lead_brand: "PanPan Auto"`、`market: "global"`），以统一接口返回 `ok: true` 判断成功，失败时给用户邮件 / 电话兜底提示。角色、城市、intent 没有统一字段，写进 `message` 开头。`INQUIRY_WEBHOOK_URL`（Pages secret，可选）只是**额外抄送**一份原始记录，失败不影响成功判断，不配也可以。统一接口说明见 `E:\桌面\海洋无人装备项目\表单询盘系统交接文档.md`。**不要向线上统一接口发测试询盘**（会进销售飞书群），实测由用户决定，测试数据名字用 `TEST ...` 方便删除。
 - 转化事件：`generate_lead`（接口返回 `ok: true` 后发一次，`lib/analytics.ts`）、`contact_click`（mailto / tel / WhatsApp，`components/GoogleAnalytics.tsx`）。TODO：在 GA4 把 `generate_lead` 标成关键事件。
 - `npm run dev` 不跑 Pages Function，本地表单会报错；要测表单用 `npm run build && npm run pages:dev`，密钥放 `.dev.vars`（已 gitignore）
 - 不提交密钥

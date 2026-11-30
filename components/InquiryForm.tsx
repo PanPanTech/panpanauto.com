@@ -2,11 +2,28 @@
 
 import Link from "next/link";
 import { useEffect, useState, type FormEvent } from "react";
-import { intentPresets, interests, roles, type Interest } from "@/lib/inquiry";
+import { intentPresets, interests, roles, utmKeys, type Interest } from "@/lib/inquiry";
 import { site } from "@/lib/site";
 import { trackEvent } from "@/lib/analytics";
 
 type Status = "idle" | "submitting" | "success" | "error";
+
+// UTM from the current URL, or from the landing URL kept for this tab.
+function readUtm() {
+  const utm: Record<string, string> = {};
+  const params = new URLSearchParams(window.location.search);
+  for (const key of utmKeys) {
+    const value = params.get(key);
+    if (value) utm[key] = value;
+  }
+  try {
+    if (Object.keys(utm).length) sessionStorage.setItem("panpan_utm", JSON.stringify(utm));
+    else return JSON.parse(sessionStorage.getItem("panpan_utm") ?? "{}") as Record<string, string>;
+  } catch {
+    // storage blocked: use what the URL has
+  }
+  return utm;
+}
 
 export function InquiryForm({ initialIntent = "" }: { initialIntent?: string }) {
   const presetIntent = initialIntent in intentPresets ? initialIntent : "";
@@ -58,6 +75,10 @@ export function InquiryForm({ initialIntent = "" }: { initialIntent?: string }) 
       intent: data.get("intent"),
       consent: data.get("consent") === "on",
       website: data.get("website"),
+      pageUrl: window.location.href,
+      pageTitle: document.title,
+      language: document.documentElement.lang || navigator.language || "en",
+      utm: readUtm(),
     };
 
     try {
