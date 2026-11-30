@@ -15,6 +15,13 @@ export function GoogleAnalytics() {
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', '${GA_MEASUREMENT_ID}');
+          try {
+            var q = new URLSearchParams(location.search), u = {};
+            ['utm_source','utm_medium','utm_campaign','utm_term','utm_content'].forEach(function (k) {
+              var v = q.get(k); if (v) u[k] = v;
+            });
+            if (Object.keys(u).length) sessionStorage.setItem('panpan_utm', JSON.stringify(u));
+          } catch (e) {}
           document.addEventListener('click', function (e) {
             var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
             if (!a) return;

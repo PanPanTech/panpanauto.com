@@ -62,7 +62,22 @@ export type InquiryInput = {
   intent?: unknown;
   consent?: unknown;
   website?: unknown;
+  pageUrl?: unknown;
+  pageTitle?: unknown;
+  language?: unknown;
+  utm?: unknown;
 };
+
+export const utmKeys = [
+  "utm_source",
+  "utm_medium",
+  "utm_campaign",
+  "utm_term",
+  "utm_content",
+] as const;
+
+export type UtmKey = (typeof utmKeys)[number];
+export type Utm = Partial<Record<UtmKey, string>>;
 
 export type InquiryRecord = {
   company: string;
@@ -78,6 +93,10 @@ export type InquiryRecord = {
   intent: string;
   consent: true;
   receivedAt: string;
+  pageUrl: string;
+  pageTitle: string;
+  language: string;
+  utm: Utm;
 };
 
 export type InquiryResult =
@@ -136,6 +155,14 @@ export function parseInquiry(input: InquiryInput): InquiryResult {
 
   if (errors.length) return { ok: false, errors };
 
+  const rawUtm =
+    input.utm && typeof input.utm === "object" ? (input.utm as Record<string, unknown>) : {};
+  const utm: Utm = {};
+  for (const key of utmKeys) {
+    const value = text(rawUtm[key], 200);
+    if (value) utm[key] = value;
+  }
+
   return {
     ok: true,
     record: {
@@ -152,6 +179,52 @@ export function parseInquiry(input: InquiryInput): InquiryResult {
       intent,
       consent: true,
       receivedAt: new Date().toISOString(),
+      pageUrl: text(input.pageUrl, 500),
+      pageTitle: text(input.pageTitle, 200),
+      language: text(input.language, 20),
+      utm,
     },
+  };
+}
+
+export const unifiedInquiryEndpoint = "https://inquiry.panpantechnology.com/api/inquiries";
+export const leadBrand = "PanPan Auto";
+
+// Maps a validated record to the PanPanTech unified inquiry fields
+// (Zoho CRM Leads + Feishu Bitable). Fields with no unified column
+// (role, city, intent) go into the message so sales still sees them.
+export function toUnifiedPayload(record: InquiryRecord, fallbackPageUrl = "") {
+  const pageUrl = record.pageUrl || fallbackPageUrl;
+  let siteDomain = "panpanauto.com";
+  try {
+    if (pageUrl) siteDomain = new URL(pageUrl).hostname;
+  } catch {
+    // keep the default domain
+  }
+  // The unified service needs a name of at least 2 characters.
+  const name = record.contactName.length >= 2 ? record.contactName : `${record.contactName} (${record.company})`;
+  const details = [
+    `Role: ${record.role}`,
+    record.city ? `City: ${record.city}` : "",
+    record.intent ? `Intent: ${record.intent}` : "",
+  ].filter(Boolean);
+  const message = [details.join("\n"), record.message].filter(Boolean).join("\n\n");
+
+  return {
+    name,
+    email: record.email,
+    company: record.company,
+    country: record.country,
+    phone: record.phone,
+    product_interest: record.productInterest.join(", "),
+    quantity: record.quantity,
+    message,
+    lead_brand: leadBrand,
+    site_domain: siteDomain,
+    page_url: pageUrl,
+    page_title: record.pageTitle,
+    language: record.language || "en",
+    market: "global",
+    ...record.utm,
   };
 }
