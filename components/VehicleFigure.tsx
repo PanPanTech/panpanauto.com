@@ -27,15 +27,12 @@ export function VehicleFigure({
         loading={priority ? "eager" : "lazy"}
         fetchPriority={priority ? "high" : "auto"}
         decoding="async"
-        className="block h-auto w-full"
+        style={{ aspectRatio: `${shot.width} / ${shot.height}` }}
+        className="block h-auto w-full object-cover"
       />
       {caption ? (
         <figcaption className="mt-2 text-xs leading-relaxed text-navy-800/80">
-          {vehicleCaption}{" "}
-          <a className="underline decoration-brass/70 underline-offset-2" href={shot.sourcePath}>
-            {shot.model} reference
-          </a>
-          .
+          {vehicleCaption}
         </figcaption>
       ) : null}
     </figure>

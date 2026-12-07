@@ -44,7 +44,7 @@ export const tintSeries: SeriesCard[] = [
   {
     href: "/products/window-tint/photochromic/",
     name: "Photochromic window tint",
-    blurb: "Photochromic film for special applications. Service life and other parameters are TBD.",
+    blurb: "Photochromic film for specialty glass applications. Service life and optical data are confirmed per quote.",
     shot: "yu7Dusk",
   },
 ];

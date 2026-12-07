@@ -1,5 +1,5 @@
 export const vehicleCaption =
-  "Xiaomi EV reference photo from the public pages at xiaomiev.com. Not a PanPan Auto installation, delivery, or case study.";
+  "Vehicle reference photo (Xiaomi EV). Not a PanPan Auto installation, delivery, or case study.";
 
 export type VehicleShot = {
   src: string;

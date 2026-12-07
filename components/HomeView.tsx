@@ -4,16 +4,17 @@ import { JsonLd } from "@/components/JsonLd";
 import { VehicleFigure } from "@/components/VehicleFigure";
 import { InstallationPhoto } from "@/components/InstallationPhoto";
 import { ProcessVideo } from "@/components/ProcessVideo";
-import { featuredSeries, ppfSeries, tintSeries } from "@/lib/catalog";
+import { featuredSeries, ppfSeries } from "@/lib/catalog";
 import { homeFaqs } from "@/lib/faq";
 import { homepageInstallationTiles, homepageProcessClip, installationsPath } from "@/lib/installations";
+import { getPosts } from "@/lib/posts";
 import { absoluteUrl, site } from "@/lib/site";
 import { shots } from "@/lib/vehicles";
 
 const pillars = [
   {
     title: "Paint protection film (PPF)",
-    body: "Clear, matte, color, and TPU lines for full-vehicle or partial protection. Open the series map, the selection notes, and the wholesale entrance.",
+    body: "Clear, matte, color, and TPU lines for full-vehicle or partial protection. Open the series map, selection notes, and wholesale inquiry path.",
     href: "/products/ppf/",
     cta: "Open the PPF pillar",
     shot: "su7Coast" as const,
@@ -21,7 +22,7 @@ const pillars = [
   },
   {
     title: "Automotive window tint",
-    body: "Nano-ceramic and photochromic window film, matched to the VLT and heat rejection a shop actually stocks.",
+    body: "Nano-ceramic and photochromic window film, matched to the VLT range and heat rejection a shop stocks.",
     href: "/products/window-tint/",
     cta: "Open the tint pillar",
     shot: "cabinDay" as const,
@@ -32,7 +33,7 @@ const pillars = [
   },
   {
     title: "Wholesale and dealer partnership",
-    body: "MOQ, samples, lead time, and the dealer application are explained in one place. Numbers stay TBD until the authorization pack replaces them.",
+    body: "MOQ tiers, evaluation samples, shipping lanes, and dealer onboarding explained in one place—confirmed in writing per brand and territory.",
     href: "/wholesale/",
     cta: "Read the wholesale policy",
     shot: "n70" as const,
@@ -46,31 +47,38 @@ const pillars = [
 const trust = [
   {
     title: "Multi-brand authorized assortment",
-    body: "PanPan Auto represents film brands including ISF, NKODA, and NANOLINK. Territory and scope follow written confirmation and are otherwise TBD.",
+    body: "PanPan Auto distributes film brands including ISF, NKODA, and NANOLINK, with territory and series scope confirmed per written authorization.",
   },
   {
-    title: "ISF as the PPF trust line",
-    body: "A premium paint-protection channel, so a shop can talk about PPF with a named brand rather than an anonymous roll.",
+    title: "ISF as the featured PPF line",
+    body: "A dedicated paint-protection channel so shops can quote PPF with a named brand rather than an anonymous roll.",
   },
   {
     title: "Wholesale first",
-    body: "Built for shops and distributors. There is no retail cart in this phase.",
+    body: "Built for installation shops and regional distributors—structured B2B quoting with no retail cart clutter.",
   },
   {
-    title: "A readable catalog",
-    body: "PPF, window tint, and wholesale policy are separate pillars instead of one crowded page.",
+    title: "Clear brand & product paths",
+    body: "PPF, window tint, brand dealer pages, and wholesale terms live in separate pillars so buyers can evaluate fast.",
   },
   {
-    title: "Inquiries a person can follow",
-    body: `Company details plus the series you want, so a quote has somewhere to start. Phone ${site.phoneDisplay}. Email ${site.email}. Response time: TBD.`,
+    title: "Direct human follow-up",
+    body: `Share your company details and target series for a tailored reply. Phone / WhatsApp ${site.phoneDisplay}. Email ${site.email}.`,
   },
   {
-    title: "A sample path",
-    body: "Samples can be requested for evaluation. Fees, freight, and credit rules are TBD. Training and cut-film support follow the authorization policy.",
+    title: "Evaluation sample path",
+    body: "Trade buyers can request film samples before bulk orders. Sample terms, freight, and credit options are confirmed in your quote reply.",
   },
 ];
 
+const authorizedBrandLinks = [
+  { href: "/brands/isf/", name: "ISF PPF", note: "Featured paint protection film line" },
+  { href: "/brands/nkoda/", name: "NKODA", note: "Automotive PPF & film assortment" },
+  { href: "/brands/nanolink/", name: "NANOLINK", note: "Authorized PPF dealer & wholesale supply" },
+];
+
 export function HomeView() {
+  const buyerGuides = getPosts();
   const itemList = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -87,17 +95,20 @@ export function HomeView() {
       <JsonLd data={itemList} />
       <JsonLd data={{ "@context": "https://schema.org", ...faqJsonLd(homeFaqs) }} />
 
-      <section className="bg-navy-950 text-paper">
-        <div className="grid">
-          <img
-            src={shots.su7Coast.src}
-            alt={shots.su7Coast.alt}
-            width={shots.su7Coast.width}
-            height={shots.su7Coast.height}
-            fetchPriority="high"
-            decoding="async"
-            className="col-start-1 row-start-1 h-auto w-full self-start"
-          />
+      <section className="relative overflow-hidden bg-navy-950 text-paper">
+        <div className="grid xl:min-h-[40rem]">
+          <div className="col-start-1 row-start-1 w-full overflow-hidden" style={{ aspectRatio: "16 / 9" }}>
+            <img
+              src={shots.su7Coast.src}
+              alt={shots.su7Coast.alt}
+              width={shots.su7Coast.width}
+              height={shots.su7Coast.height}
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
+              className="block h-full w-full object-cover"
+            />
+          </div>
           <div
             aria-hidden="true"
             className="pointer-events-none col-start-1 row-start-1 hidden bg-gradient-to-r from-navy-950 via-navy-950/85 to-navy-950/10 xl:block"
@@ -105,22 +116,25 @@ export function HomeView() {
           <div className="col-start-1 row-start-2 xl:row-start-1 xl:self-end">
             <div className="mx-auto flex max-w-page flex-col justify-end px-4 py-10 sm:px-6 xl:py-14">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brass-bright">
-                ISF · NKODA · NANOLINK
+                <Link href="/brands/isf/" className="hover:underline">ISF</Link>
+                {" · "}
+                <Link href="/brands/nkoda/" className="hover:underline">NKODA</Link>
+                {" · "}
+                <Link href="/brands/nanolink/" className="hover:underline">NANOLINK</Link>
               </p>
               <h1 className="mt-4 max-w-3xl text-4xl font-semibold tracking-tight md:text-6xl">
                 PanPan Auto — wholesale ISF paint protection film and auto film
               </h1>
               <p className="mt-5 max-w-2xl text-lg leading-8 text-paper/90">
-                For tint shops, restyling studios, and regional distributors. <strong>PanPan Auto</strong> is a
-                multi-brand authorized dealer. The assortment includes <strong>ISF paint protection film</strong> and{" "}
-                <strong>NKODA / NANOLINK</strong> film, so window tint, install supplies, and selected parts can fill one
-                purchase list. Quotes, samples, and dealer talks start at the same door.
+                For tint shops, restyling studios, and regional distributors. <strong>PanPan Auto</strong> is an
+                authorized multi-brand dealer supplying <strong>ISF paint protection film</strong> alongside{" "}
+                <strong>NKODA and NANOLINK</strong> auto film—so PPF, window tint, and shop programs fit one wholesale
+                relationship.
               </p>
               <p className="mt-4 max-w-2xl text-sm leading-6 text-paper/75">
-                This B2B wholesale site is operated by PanPan Auto / PanPanTech (panpanauto.com). We are an authorized
-                dealer and distributor channel for brands including ISF, NKODA, and NANOLINK. We are not the ISF or
-                NANOLINK factory website. Ask us for specifications, lead times, and wholesale tiers. Anything not yet
-                confirmed is marked TBD and should be checked on the official brand page.
+                Operated by PanPanTech (panpanauto.com). We are an authorized dealer and distributor, not the brand
+                factory website. Official technical data sheets, wholesale tiers, MOQ, and lead times are confirmed in
+                writing per quote.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link href="/contact/" className="rounded-full bg-brass-bright px-5 py-3 text-sm font-semibold text-navy-950">
@@ -134,7 +148,7 @@ export function HomeView() {
                 </Link>
               </div>
               <p className="mt-8 max-w-xl text-xs leading-5 text-paper/70">
-                Xiaomi EV reference photo from xiaomiev.com — not a PanPan installation.{" "}
+                Vehicle reference photo (Xiaomi EV) — not a PanPan Auto installation.{" "}
                 <Link className="underline" href="/products/window-tint/">Window tint</Link>
                 {" · "}
                 <Link className="underline" href="/wholesale/">Wholesale</Link>
@@ -157,6 +171,18 @@ export function HomeView() {
               </li>
             ))}
           </ul>
+          <div className="mt-8 grid gap-3 sm:grid-cols-3">
+            {authorizedBrandLinks.map((brand) => (
+              <Link
+                key={brand.href}
+                href={brand.href}
+                className="rounded-2xl border border-line bg-white px-5 py-4 transition-colors hover:border-brass"
+              >
+                <span className="block text-sm font-semibold text-navy-950">{brand.name} dealer page →</span>
+                <span className="mt-1 block text-xs text-ink/70">{brand.note}</span>
+              </Link>
+            ))}
+          </div>
           <p className="mt-6 text-sm">
             <Link href="/about/" className="font-semibold text-navy-900 underline decoration-brass underline-offset-4">
               Read the authorization and partnership outline
@@ -170,8 +196,8 @@ export function HomeView() {
           Three assortment pillars
         </h2>
         <p className="prose-measure mt-3 text-base leading-7 text-ink/75">
-          Phase 1 focuses on film and wholesale conversion. Enter a pillar, choose a series, then send an inquiry.
-          That path is easier to buy from, and easier to index, than one page piled with every category.
+          Enter a product or trade pillar, select the series that matches your bay, and send one consolidated wholesale
+          inquiry.
         </p>
         <div className="mt-8 grid gap-6 lg:grid-cols-3">
           {pillars.map((pillar) => (
@@ -192,7 +218,7 @@ export function HomeView() {
                 <Link href={pillar.href} className="mt-4 text-sm font-semibold text-navy-900">
                   {pillar.cta} →
                 </Link>
-                <p className="mt-3 text-xs text-navy-800/70">Xiaomi EV reference photo — not a PanPan installation.</p>
+                <p className="mt-3 text-xs text-navy-800/70">Reference vehicle photo — not a PanPan installation.</p>
               </div>
             </article>
           ))}
@@ -205,8 +231,7 @@ export function HomeView() {
             Flagship series at a glance
           </h2>
           <p className="prose-measure mt-3 leading-7 text-ink/75">
-            These are the Phase 1 landing series. Full specifications, comparison tables, and FAQs belong on each
-            product page. This row only routes you there.
+            Open any series below for application scope, specification confirmation details, and sample inquiry links.
           </p>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {featuredSeries.map((series) => (
@@ -217,7 +242,7 @@ export function HomeView() {
                     <Link href={series.href}>{series.name}</Link>
                   </h3>
                   <p className="mt-2 text-sm leading-6 text-ink/75">{series.blurb}</p>
-                  <p className="mt-2 text-xs text-navy-800/70">Xiaomi EV reference photo — not a PanPan installation.</p>
+                  <p className="mt-2 text-xs text-navy-800/70">Reference vehicle photo — not a PanPan installation.</p>
                 </div>
               </li>
             ))}
@@ -239,19 +264,17 @@ export function HomeView() {
             Why PanPan Auto
           </h2>
           <p className="mt-4 leading-8 text-ink/80">
-            A tint shop or restyling studio buys for a steady supply, specifications that can be explained, and a
-            person who answers when something is wrong. <strong>PanPan Auto</strong> puts the{" "}
-            <strong>multi-brand authorized dealer role</strong> in the open — featuring <strong>ISF</strong> paint
-            protection film, with <strong>NKODA / NANOLINK</strong> film in the same assortment — next to a{" "}
-            <strong>wholesale inquiry path</strong>. You can see who you are talking to, which authorization chain the
-            goods follow, and how to ask for a sample and a quote.
+            A tint shop or restyling studio buys for steady supply, verifiable specifications, and accountable trade
+            support. <strong>PanPan Auto</strong> puts our <strong>multi-brand authorized dealer role</strong> in the
+            open — featuring <strong>ISF</strong> paint protection film alongside <strong>NKODA and NANOLINK</strong>{" "}
+            — paired with a straightforward <strong>wholesale inquiry path</strong>.
           </p>
-          <h3 className="mt-6 text-lg font-semibold">The boundary we will actually keep</h3>
+          <h3 className="mt-6 text-lg font-semibold">The boundary we keep</h3>
           <ul className="mt-3 space-y-2 text-sm leading-6 text-ink/80">
-            <li>We are a multi-brand authorized dealer and distributor of auto film and parts (ISF, NKODA, NANOLINK, and related lines). Territory and product coverage follow written authorization and are otherwise TBD.</li>
-            <li>We handle wholesale quotes, samples, and partnership talks for shops and distributors. Public phone: {site.phoneDisplay}. Email: {site.email}.</li>
-            <li>We are not the ISF or NANOLINK factory website, and we are not a single-brand factory site. We do not impersonate a source factory or claim an exclusivity we have not been given.</li>
-            <li>We do not publish national sales rankings or invented warranty, MOQ, or lead-time figures. Unconfirmed items stay TBD and follow the official brand page.</li>
+            <li>We are a multi-brand authorized dealer and distributor for auto film (ISF, NKODA, NANOLINK, and related lines), with territory and series scope confirmed per written authorization.</li>
+            <li>We handle wholesale quotes, evaluation samples, and regional dealer talks. Public phone / WhatsApp: {site.phoneDisplay}. Email: {site.email}.</li>
+            <li>We are not the ISF, NKODA, or NANOLINK factory website, and we never impersonate a source factory or claim ungranted exclusivity.</li>
+            <li>We do not publish unverified rankings or invented warranty, MOQ, or lead-time figures—every technical and trade term is confirmed in writing on your quote.</li>
           </ul>
           <div className="mt-6 flex flex-wrap gap-4 text-sm font-semibold">
             <Link href="/about/" className="rounded-full bg-navy-900 px-4 py-2 text-white">Read about us</Link>
@@ -267,14 +290,15 @@ export function HomeView() {
             Supply programs for tint and restyling shops
           </h2>
           <p className="mt-3 max-w-2xl text-paper/75">
-            Group the assortment by the job, so a buyer is not stuck with a single SKU and an empty shelf. Starter
-            SKUs and labor references are TBD and will be written on the solutions page once they are confirmed.
+            Group the assortment around real shop jobs so your shelf stays balanced. Exact starter SKUs and roll
+            volumes are configured with your quote.
           </p>
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             <article className="rounded-2xl bg-white/5 p-5">
               <h3 className="text-lg font-semibold">Starter set</h3>
               <p className="mt-2 text-sm leading-6 text-paper/75">
-                A base PPF roll, a core window-tint specification, and the direction of common install supplies. The list is TBD. It suits a new shop checking the brand and the process.
+                A core PPF roll, primary nano-ceramic window-tint VLT options, and install-supply guidance tailored for
+                shops onboarding the assortment.
               </p>
               <p className="mt-4 text-sm">
                 <Link className="underline" href="/solutions/">Program page</Link>
@@ -285,7 +309,8 @@ export function HomeView() {
             <article className="rounded-2xl bg-white/5 p-5">
               <h3 className="text-lg font-semibold">Full-vehicle PPF project</h3>
               <p className="mt-2 text-sm leading-6 text-paper/75">
-                Material and series choices for a full body, a front clip, or high-wear panels. Usage estimates are TBD.
+                Material and series matching for full-body wraps, front clips, or high-wear panels, with roll usage
+                scoped per vehicle mix.
               </p>
               <p className="mt-4 text-sm">
                 <Link className="underline" href="/contact/?intent=full-body">Ask about a full vehicle</Link>
@@ -296,7 +321,8 @@ export function HomeView() {
             <article className="rounded-2xl bg-white/5 p-5">
               <h3 className="text-lg font-semibold">Tint and PPF together</h3>
               <p className="mt-2 text-sm leading-6 text-paper/75">
-                Appearance protection and heat rejection across the same customer relationship, so the shop can raise the ticket without inventing a bundle price.
+                Combine paint protection and cabin heat rejection under one wholesale channel to raise average job value
+                and simplify repeat reorders.
               </p>
               <p className="mt-4 text-sm">
                 <Link className="underline" href="/products/window-tint/">Window tint</Link>
@@ -314,16 +340,14 @@ export function HomeView() {
           Shop installations
         </h2>
         <p className="prose-measure mt-3 leading-7 text-ink/75">
-          Finished vehicles photographed at a partner installation shop, and a short process clip from the bay. This
-          is authorized-installer work, not PanPan Auto’s own retail store. Film series and SKUs are not labeled.
+          Finished vehicles photographed at a partner installation shop, plus a short process clip from the bay. This is
+          partner-shop work, not PanPan Auto’s own retail store. Film series and SKUs are not labeled.
         </p>
         <div className="mt-8 grid items-start gap-6 xl:grid-cols-[16rem_minmax(0,1fr)]">
           <figure className="mx-auto w-full max-w-sm xl:max-w-none">
             <ProcessVideo
               video={homepageProcessClip}
-              autoPlay
               loop
-              preload="metadata"
               className="rounded-2xl"
             />
             <figcaption className="mt-2 text-sm leading-6 text-ink/75">
@@ -370,25 +394,39 @@ export function HomeView() {
             Selection and installation notes
           </h2>
           <p className="mt-3 max-w-2xl text-ink/75">
-            Definitions and comparisons a shop can cite when explaining a proposal — and that a search or answer engine can quote without a fabricated spec.
+            Practical buyer guides, comparison checklists, and specification notes for tint shops and wholesale buyers.
           </p>
-          <div className="mt-8 grid gap-4 md:grid-cols-2">
+          <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
             <article className="rounded-2xl border border-line p-5">
-              <h3 className="text-xl font-semibold">
-                <Link href="/blog/what-is-tpu-ppf/">What is TPU paint protection film?</Link>
+              <h3 className="text-lg font-semibold">
+                <Link href="/blog/what-is-tpu-ppf/" className="hover:text-brass">
+                  What is TPU paint protection film?
+                </Link>
               </h3>
               <p className="mt-2 text-sm leading-6 text-ink/75">
-                A definition of TPU PPF, and the boundary with PVC and TPH.
+                How TPU PPF differs from PVC, TPH, and ceramic coating, and what to verify on a TDS.
               </p>
             </article>
             <article className="rounded-2xl border border-line p-5">
-              <h3 className="text-xl font-semibold">
-                <Link href="/blog/ppf-vs-vinyl-wrap/">Color PPF vs vinyl wrap</Link>
+              <h3 className="text-lg font-semibold">
+                <Link href="/blog/ppf-vs-vinyl-wrap/" className="hover:text-brass">
+                  Color PPF vs. vinyl wrap
+                </Link>
               </h3>
               <p className="mt-2 text-sm leading-6 text-ink/75">
-                How to choose between a protective color film and a traditional color-change wrap.
+                How shops separate protective color TPU film from traditional PVC color-change wraps.
               </p>
             </article>
+            {buyerGuides.map((post) => (
+              <article key={post.slug} className="rounded-2xl border border-line p-5">
+                <h3 className="text-lg font-semibold">
+                  <Link href={post.path} className="hover:text-brass">
+                    {post.title}
+                  </Link>
+                </h3>
+                <p className="mt-2 text-sm leading-6 text-ink/75">{post.description}</p>
+              </article>
+            ))}
           </div>
           <Link href="/blog/" className="mt-6 inline-block text-sm font-semibold underline decoration-brass underline-offset-4">
             Open the guide index
@@ -433,9 +471,10 @@ export function HomeView() {
               Ready to stock, or to talk about a territory?
             </h2>
             <p className="mt-3 max-w-2xl leading-7">
-              Tell us the shop type, the region, and the series. PanPan Auto replies with the sample and wholesale
-              next step. The promised response time is TBD and will be written here and on the inquiry page before it
-              is treated as a commitment. You can also call <a className="font-semibold underline" href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</a> or email <a className="font-semibold underline" href={`mailto:${site.email}`}>{site.email}</a>.
+              Share your shop type, destination market, and target series. Our wholesale team replies with official data
+              sheets, sample terms, and pricing next steps. You can also call or message on WhatsApp at{" "}
+              <a className="font-semibold underline" href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</a> or email{" "}
+              <a className="font-semibold underline" href={`mailto:${site.email}`}>{site.email}</a>.
             </p>
           </div>
           <div className="flex flex-wrap gap-3">
