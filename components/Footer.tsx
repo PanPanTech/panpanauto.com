@@ -26,17 +26,31 @@ export function Footer() {
               </dd>
             </div>
             <div className="flex gap-2">
-              <dt>WeChat</dt>
-              <dd>{site.wechat}</dd>
+              <dt>WhatsApp</dt>
+              <dd>
+                <a className="hover:text-white" href={site.whatsappUrl} target="_blank" rel="noopener noreferrer">
+                  {site.phoneDisplay}
+                </a>
+              </dd>
             </div>
-            <div className="flex gap-2">
-              <dt>Address</dt>
-              <dd>{site.address}</dd>
-            </div>
-            <div className="flex gap-2">
-              <dt>Hours</dt>
-              <dd>{site.hours}</dd>
-            </div>
+            {site.wechat ? (
+              <div className="flex gap-2">
+                <dt>WeChat</dt>
+                <dd>{site.wechat}</dd>
+              </div>
+            ) : null}
+            {site.address ? (
+              <div className="flex gap-2">
+                <dt>Address</dt>
+                <dd>{site.address}</dd>
+              </div>
+            ) : null}
+            {site.hours ? (
+              <div className="flex gap-2">
+                <dt>Hours</dt>
+                <dd>{site.hours}</dd>
+              </div>
+            ) : null}
           </dl>
         </div>
         {footerNav.map((group) => (
@@ -62,7 +76,10 @@ export function Footer() {
             © {new Date().getFullYear()} PanPan Auto. Studio reference photos are Xiaomi EV images, not PanPan
             installations. Shop stills are partner-shop work.
           </p>
-          <p>panpanauto.com · Specifications, MOQ, warranty, and lead time remain TBD until confirmed.</p>
+          <p>
+            panpanauto.com · Technical specifications, MOQ, warranty terms, and lead times are confirmed in writing per
+            brand and territory.
+          </p>
         </div>
       </div>
     </footer>

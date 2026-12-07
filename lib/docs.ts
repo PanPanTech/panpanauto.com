@@ -10,17 +10,20 @@ export const docs = {
     eyebrow: "Index",
     title: "Film series index",
     description:
-      "Phase 1 film index for PanPan Auto: ISF-led PPF series and window tint, sold wholesale to shops and dealers.",
-    lede: "Phase 1 is a film catalog with a wholesale path. Open a series for the outline, then send an inquiry. Full comparison tables are not published until the figures are confirmed.",
+      "Wholesale auto film catalog from PanPan Auto: ISF, NKODA, and NANOLINK PPF and window tint series for installation shops and regional dealers.",
+    lede: "Explore our core PPF and window-tint series, then request technical data sheets and wholesale tiers through one inquiry form.",
     shot: "yu7Mountain",
     crumbs: [home, { label: "Film series index" }],
     paragraphs: [
-      "PanPan Auto distributes paint protection film and window tint as an authorized multi-brand dealer. ISF is the featured PPF brand. NKODA and NANOLINK sit in the same portfolio. This index only routes you. It does not replace a written quote.",
+      "PanPan Auto distributes paint protection film and automotive window tint as an authorized multi-brand dealer. ISF is our featured PPF brand, alongside NKODA and NANOLINK within our authorized portfolio. Official data sheets and current roll availability are confirmed in writing with every wholesale quote.",
     ],
     series: featuredSeries,
     links: [
       { href: "/products/ppf/", label: "PPF pillar" },
       { href: "/products/window-tint/", label: "Window tint pillar" },
+      { href: "/brands/isf/", label: "ISF dealer" },
+      { href: "/brands/nkoda/", label: "NKODA dealer" },
+      { href: "/brands/nanolink/", label: "NANOLINK dealer" },
       { href: "/contact/", label: "Inquiry" },
     ],
   },
@@ -29,17 +32,20 @@ export const docs = {
     eyebrow: "PPF",
     title: "Paint protection film (PPF)",
     description:
-      "Wholesale paint protection film from PanPan Auto: clear, matte, color, and TPU series for shops. Authorized dealer, not the factory.",
-    lede: "Clear, matte, color, and TPU lines for full-vehicle or partial protection. Use this pillar to pick a series, then ask for a wholesale quote.",
+      "Wholesale paint protection film from PanPan Auto: clear, matte, color, and TPU series for shops. Authorized multi-brand dealer, not the factory.",
+    lede: "Clear, matte, color, and TPU paint protection film lines for full-vehicle or partial coverage. Choose a finish below and request a wholesale quote.",
     shot: "su7Coast",
     crumbs: [home, { href: "/products/", label: "Film" }, { label: "Paint protection film" }],
     paragraphs: [
-      "Paint protection film (PPF, sometimes called invisible paint film) is a clear or colored film applied to automotive paint to reduce the effect of stone chips, scratches, and daily wear. It is not a ceramic coating, and it does not replace careful driving or maintenance.",
-      "PanPan Auto supplies ISF and related NKODA / NANOLINK film as an authorized dealer and distributor. Thickness, warranty years, and self-healing claims are TBD until they are taken from the official brand page or a written confirmation. We do not publish unverified numbers here.",
+      "Paint protection film (PPF, also called invisible paint film) is a clear or colored layer applied over automotive paint to absorb stone chips, light scratches, and road abrasion. It is not a ceramic coating and does not replace proper maintenance.",
+      "PanPan Auto supplies ISF, NKODA, and NANOLINK film as an authorized multi-brand dealer and distributor. Exact thickness, top-coat behavior, and warranty terms depend on the selected brand and SKU, and are shared from official brand documentation upon quote.",
     ],
     series: ppfSeries,
     links: [
+      { href: "/brands/isf/", label: "ISF PPF dealer" },
+      { href: "/brands/nanolink/", label: "NANOLINK dealer" },
       { href: "/blog/what-is-tpu-ppf/", label: "What is TPU PPF" },
+      { href: "/blog/wholesale-ppf-quote-checklist/", label: "Wholesale quote checklist" },
       { href: "/wholesale/", label: "Wholesale policy" },
       { href: "/contact/", label: "Request a quote" },
     ],
@@ -48,17 +54,19 @@ export const docs = {
     path: "/products/ppf/clear/",
     eyebrow: "Clear gloss PPF",
     title: "Clear gloss PPF",
-    description: "Clear gloss paint protection film for shop base stock. Wholesale inquiry via PanPan Auto. Specs TBD.",
-    lede: "Clear gloss paint protection is the usual first roll on a shop shelf: protection without a color change.",
+    description:
+      "Clear gloss paint protection film for automotive shop base stock. Request official TDS, roll sizes, and wholesale pricing from PanPan Auto.",
+    lede: "Clear gloss paint protection film is the core shelf line for most tint and detailing shops: paint protection without altering factory color.",
     shot: "su7Coast",
     crumbs: [home, { href: "/products/ppf/", label: "PPF" }, { label: "Clear gloss" }],
     paragraphs: [
-      "This series is positioned as the base clear-gloss line. Finish name, roll sizes, and which ISF (or related) SKUs are in the current PanPan assortment are confirmed on inquiry. Nothing below is a published specification.",
+      "Clear gloss PPF covers front-clip packages, high-wear panels, and full-body installations. Available series names, roll widths, and official technical data sheets for ISF, NKODA, and NANOLINK lines in our authorized assortment are provided with your wholesale quote.",
     ],
     showSpecs: true,
     links: [
       { href: "/products/ppf/tpu/", label: "TPU material notes" },
       { href: "/products/ppf/matte/", label: "Matte / satin" },
+      { href: "/blog/clear-gloss-vs-matte-ppf/", label: "Clear gloss vs matte guide" },
       { href: "/contact/?intent=sample", label: "Ask for a sample" },
     ],
   },
@@ -66,17 +74,19 @@ export const docs = {
     path: "/products/ppf/matte/",
     eyebrow: "Matte / satin PPF",
     title: "Matte / satin PPF",
-    description: "Matte and satin paint protection film for shops that need a quieter finish. Wholesale via PanPan Auto. Specs TBD.",
-    lede: "Matte and satin PPF cover protection jobs where the shop also wants a lower-gloss appearance.",
+    description:
+      "Wholesale matte and satin paint protection film for shops needing a low-gloss finish. Official specs and samples confirmed via PanPan Auto.",
+    lede: "Matte and satin PPF combine stone-chip protection with a low-gloss finish for both factory matte paint and gloss-to-satin conversions.",
     shot: "yu7Silhouette",
     crumbs: [home, { href: "/products/ppf/", label: "PPF" }, { label: "Matte / satin" }],
     paragraphs: [
-      "Treat matte film as its own series, not as clear gloss with a different photo. Care requirements and which authorized SKUs are stocked are TBD. The studio image is a Xiaomi EV reference for finish discussion, not a PanPan install.",
+      "Evaluate matte PPF as a distinct product line with its own care guidance and top-coat profile rather than a finish variant of clear gloss. Authorized matte SKUs, roll sizes, and maintenance notes are confirmed in writing with your quote.",
     ],
     showSpecs: true,
     links: [
       { href: "/products/ppf/clear/", label: "Clear gloss" },
       { href: "/products/ppf/color/", label: "Color PPF" },
+      { href: "/blog/clear-gloss-vs-matte-ppf/", label: "Clear gloss vs matte guide" },
       { href: "/contact/", label: "Inquiry" },
     ],
   },
@@ -84,12 +94,13 @@ export const docs = {
     path: "/products/ppf/color/",
     eyebrow: "Color PPF",
     title: "Color PPF",
-    description: "Colored TPU protection film for wholesale shops. Real-paint and diamond lines depend on authorization. Specs TBD.",
-    lede: "Color PPF is colored protection film. Real-paint, diamond, and other lines are only listed once the authorized assortment is confirmed.",
+    description:
+      "Wholesale colored TPU paint protection film for automotive restyling shops. Confirm authorized color series, samples, and TDS via PanPan Auto.",
+    lede: "Color PPF pairs paint-protection film construction with solid, metallic, or specialty finishes for shops offering protective color-change jobs.",
     shot: "yu7Showroom",
     crumbs: [home, { href: "/products/ppf/", label: "PPF" }, { label: "Color PPF" }],
     paragraphs: [
-      "Do not quote a color line to a vehicle owner until the SKU, color code, and warranty are in writing. Those items are TBD on this page. For the difference between color PPF and a vinyl wrap, read the guide.",
+      "Always verify the exact SKU, color swatch, batch availability, and written brand warranty before quoting a color PPF job to a vehicle owner. Send your desired finish family and roll volume to receive our current authorized color options and sample terms.",
     ],
     showSpecs: true,
     links: [
@@ -102,17 +113,19 @@ export const docs = {
     path: "/products/ppf/tpu/",
     eyebrow: "TPU PPF",
     title: "TPU paint protection film",
-    description: "TPU paint protection film selection notes for wholesale shops. PanPan Auto is an authorized dealer. Material specs TBD.",
-    lede: "TPU is the material family behind most premium paint protection film. This page explains the selection conversation, not a lab report.",
+    description:
+      "TPU paint protection film wholesale selection guide for shops. PanPan Auto is an authorized multi-brand dealer for ISF, NKODA, and NANOLINK.",
+    lede: "Thermoplastic polyurethane (TPU) is the core base material behind modern automotive paint protection film. Request verified brand TDS before stocking.",
     shot: "yu7Aurora",
     crumbs: [home, { href: "/products/ppf/", label: "PPF" }, { label: "TPU PPF" }],
     paragraphs: [
-      "Thermoplastic polyurethane film is distinct from PVC and TPH. Shops should confirm the material line on the authorized assortment before they promise a result. Thickness, top-coat behavior, and warranty years are TBD.",
-      "PanPan Auto can introduce the ISF-led TPU lines it is authorized to sell. We do not speak as the factory.",
+      "TPU film offers higher elasticity, curve conformability, and outdoor durability than PVC or TPH alternatives. Before stocking a line, shops should confirm the written base material, total thickness, top-coat properties, and warranty scope directly on the brand's data sheet.",
+      "PanPan Auto introduces the ISF, NKODA, and NANOLINK TPU series we are authorized to distribute. We operate as a trade dealer and distributor rather than the factory, and share official product specifications with each quote.",
     ],
     showSpecs: true,
     links: [
       { href: "/blog/what-is-tpu-ppf/", label: "What is TPU PPF" },
+      { href: "/blog/ppf-sample-evaluation/", label: "How to evaluate a PPF sample" },
       { href: "/products/ppf/clear/", label: "Clear gloss" },
       { href: "/contact/", label: "Inquiry" },
     ],
@@ -122,16 +135,17 @@ export const docs = {
     eyebrow: "Window tint",
     title: "Automotive window tint",
     description:
-      "Wholesale automotive window tint from PanPan Auto: nano-ceramic and photochromic series for shops. VLT and heat-rejection figures TBD.",
-    lede: "Nano-ceramic and photochromic window films, matched to a shop’s VLT and heat-rejection needs. Published optical numbers are TBD.",
+      "Wholesale automotive window tint from PanPan Auto: nano-ceramic and photochromic series for tint shops. Official VLT, TSER, and IRR on quote.",
+    lede: "Nano-ceramic and photochromic automotive glass films matched to the VLT range and heat-rejection tiers your shop stocks.",
     shot: "cabinYu7",
     crumbs: [home, { href: "/products/", label: "Film" }, { label: "Window tint" }],
     paragraphs: [
-      "Window tint on this site means automotive glass film for heat and light control, supplied wholesale to installers. It is a separate pillar from paint protection film, and the two are often reordered together.",
-      "VLT, infrared rejection, and warranty are TBD until taken from the brand’s current sheet. Do not reuse a competitor’s percentage on a quote.",
+      "Automotive window tint is supplied wholesale to installation shops and distributors for cabin heat control, UV reduction, and glare management. Many shops consolidate window tint and PPF into one replenishment workflow.",
+      "Exact VLT, TSER, IRR wavebands, glass test substrates, and warranty coverage are taken directly from the brand's current data sheet upon inquiry so you never rely on unverified percentages.",
     ],
     series: tintSeries,
     links: [
+      { href: "/blog/window-tint-vlt-tser-irr/", label: "Compare VLT, TSER & IRR" },
       { href: "/products/ppf/", label: "PPF pillar" },
       { href: "/solutions/", label: "Shop programs" },
       { href: "/contact/", label: "Inquiry" },
@@ -141,15 +155,17 @@ export const docs = {
     path: "/products/window-tint/nano-ceramic/",
     eyebrow: "Nano-ceramic",
     title: "Nano-ceramic window tint",
-    description: "Nano-ceramic automotive window tint for wholesale shop inventory. Optical specs TBD. PanPan Auto authorized dealer.",
-    lede: "Ceramic window film is the main tint candidate for a shop that wants heat rejection without guessing a VLT from a photo.",
+    description:
+      "Wholesale nano-ceramic automotive window tint for installation shops. Request VLT steps, TDS, and samples from authorized dealer PanPan Auto.",
+    lede: "Nano-ceramic window film is a core high-margin glass line for shops targeting infrared heat rejection without signal interference.",
     shot: "cabinDay",
     crumbs: [home, { href: "/products/window-tint/", label: "Window tint" }, { label: "Nano-ceramic" }],
     paragraphs: [
-      "Ask for the VLT steps you actually stock, the roll width, and the warranty that the brand will stand behind. All of those are TBD here. The cabin photo is a Xiaomi EV reference for glass discussion, not an installed PanPan film.",
+      "Tell us the VLT steps your local regulations and customers require, along with your preferred roll width and estimated roll count. We reply with current authorized SKUs, official optical test data (including test wavebands), and wholesale pricing.",
     ],
     showSpecs: true,
     links: [
+      { href: "/blog/window-tint-vlt-tser-irr/", label: "VLT, TSER & IRR guide" },
       { href: "/products/window-tint/photochromic/", label: "Photochromic" },
       { href: "/contact/?intent=sample", label: "Sample request" },
     ],
@@ -158,16 +174,18 @@ export const docs = {
     path: "/products/window-tint/photochromic/",
     eyebrow: "Photochromic",
     title: "Photochromic window tint",
-    description: "Photochromic automotive window tint for special applications. Service life and specs TBD. Wholesale via PanPan Auto.",
-    lede: "Photochromic film is a special-application series. Service life and the conditions that change its shade are TBD.",
+    description:
+      "Wholesale photochromic automotive window tint for specialty glass projects. Confirm availability, specs, and sample rules via PanPan Auto.",
+    lede: "Photochromic window film is a specialty series that shifts tint level in response to UV exposure. Confirm suitability and specs per project.",
     shot: "yu7Dusk",
     crumbs: [home, { href: "/products/window-tint/", label: "Window tint" }, { label: "Photochromic" }],
     paragraphs: [
-      "Use an inquiry to confirm whether this series is in the current authorized assortment, which glass positions it suits, and how samples are handled. Do not infer performance from the dusk reference photo.",
+      "Use the inquiry form to confirm current availability in our authorized assortment, recommended glass positions, activation range, service-life documentation, and sample order terms.",
     ],
     showSpecs: true,
     links: [
       { href: "/products/window-tint/nano-ceramic/", label: "Nano-ceramic" },
+      { href: "/blog/window-tint-vlt-tser-irr/", label: "VLT, TSER & IRR guide" },
       { href: "/contact/?intent=sample", label: "Sample request" },
     ],
   },
@@ -176,18 +194,20 @@ export const docs = {
     eyebrow: "Wholesale",
     title: "Wholesale and dealer partnership",
     description:
-      "Wholesale policy outline for PanPan Auto: MOQ, samples, lead time, and dealer applications. Figures are TBD until authorization documents are published.",
-    lede: "MOQ, samples, lead time, and the dealer application live in one place. Specific numbers are replaced with TBD until the authorization pack is ready.",
+      "Wholesale policy outline for PanPan Auto: how shops and distributors request quotes, samples, MOQ tiers, and shipping lanes for PPF and tint.",
+    lede: "One structured B2B channel for tint shops, restyling studios, and regional distributors. Share your series, volume, and destination for written terms.",
     shot: "n70",
     crumbs: [home, { label: "Wholesale" }],
     paragraphs: [
-      "PanPan Auto sells to tint shops, restyling studios, and regional distributors. This is not a retail checkout. A quote follows an inquiry that names the company, the series, and a volume.",
-      "Sample cost, whether a sample credits a later order, Incoterms, and territory exclusivity are TBD. Training and cut-software support depend on the brand authorization and the cooperation level, which are also TBD.",
-      "If the conversation is a regional dealership rather than a repeat shop order, continue to the dealer application outline and keep the same company details on the inquiry form.",
+      "PanPan Auto operates strictly as a B2B wholesale supplier for installation shops and regional distributors—not a retail checkout. Quotes are prepared around your company profile, target film series, roll dimensions, and delivery destination.",
+      "Minimum order quantities, sample charges and freight credits, Incoterms, and lead times depend on the ordered brand and destination lane and are confirmed in writing with your quote. Installer training, cut-film software access, and territory terms follow brand authorization and partnership tier.",
+      "If you are exploring regional distribution rather than shop replenishment, review the dealer application outline and submit your company details through the same inquiry form.",
     ],
     showSpecs: true,
     links: [
       { href: "/dealers/apply/", label: "Dealer application" },
+      { href: "/blog/wholesale-ppf-quote-checklist/", label: "Wholesale quote checklist" },
+      { href: "/blog/ppf-wholesale-landed-cost/", label: "Landed cost comparison guide" },
       { href: "/contact/?intent=wholesale", label: "Wholesale inquiry" },
       { href: "/about/", label: "Authorization identity" },
     ],
@@ -197,20 +217,21 @@ export const docs = {
     eyebrow: "About",
     title: "About PanPan Auto",
     description:
-      "PanPan Auto is a multi-brand authorized dealer and distributor for ISF, NKODA, and NANOLINK auto film. Not the factory.",
-    lede: "PanPan Auto (panpanauto.com) is the B2B site operated by PanPanTech for authorized distribution of auto film and selected parts.",
+      "PanPan Auto is an authorized multi-brand dealer and distributor for ISF, NKODA, and NANOLINK auto film, operated by PanPanTech. Not the factory.",
+    lede: "PanPan Auto (panpanauto.com) is the B2B automotive film channel operated by PanPanTech for authorized multi-brand wholesale distribution.",
     shot: "n90",
     crumbs: [home, { label: "About" }],
     paragraphs: [
-      "We are a multi-brand authorized dealer and distributor. The portfolio includes ISF, NKODA, and NANOLINK. ISF is the featured paint-protection brand. Territory and product-line coverage follow written authorization and are TBD on this page until that document is published.",
-      `We are the contact for wholesale quotes, samples, and partnership talks. The public phone is ${site.phoneDisplay}. Email is ${site.email}. WeChat, address, and hours are TBD.`,
-      "We are not the ISF or NANOLINK factory website. We do not claim to be the source factory, and we do not publish unverified sales rankings, warranty years, MOQ, or lead times.",
+      "We operate as an authorized multi-brand dealer and distributor representing ISF, NKODA, and NANOLINK auto film, with ISF as our featured paint-protection line. Exact territory scope and authorized SKU lists follow written brand documentation.",
+      `Our team handles wholesale quotes, sample coordination, and regional dealer discussions for overseas shops and distributors. Direct phone and WhatsApp: ${site.phoneDisplay}. Sales email: ${site.email}.`,
+      "We are transparent about our channel role: PanPan Auto is not the ISF, NKODA, or NANOLINK factory website. We do not fabricate rankings, thickness numbers, warranty years, or delivery promises—every technical specification and commercial term is confirmed in writing on your quote.",
     ],
     links: [
+      { href: "/brands/isf/", label: "ISF PPF dealer" },
+      { href: "/brands/nkoda/", label: "NKODA film dealer" },
+      { href: "/brands/nanolink/", label: "NANOLINK dealer" },
       { href: "/wholesale/", label: "Wholesale policy" },
       { href: "/contact/", label: "Contact" },
-      { href: "/products/ppf/", label: "PPF pillar" },
-      { href: "/brands/nanolink/", label: "NANOLINK dealer" },
     ],
   },
   dealers: {
@@ -218,16 +239,18 @@ export const docs = {
     eyebrow: "Dealers",
     title: "Dealer application",
     description:
-      "Outline for a PanPan Auto regional dealer application. Review timing and territory policy are TBD. Start with a company inquiry.",
-    lede: "Regional distributors use this outline, then leave company details on the inquiry form. Review timing is TBD.",
+      "Regional dealer and distributor onboarding outline for PanPan Auto. Apply to distribute ISF, NKODA, or NANOLINK auto film in your market.",
+    lede: "Regional distributors can review our qualification scope below and start the conversation with company and territory details on the inquiry form.",
     shot: "yu7Street",
     crumbs: [home, { href: "/wholesale/", label: "Wholesale" }, { label: "Dealer application" }],
     paragraphs: [
-      "A useful application names the legal company, the territory you already serve, the film categories you want, and how you support installers. Empty requests and requests that ask us to impersonate the factory are not a fit.",
-      "Exclusivity, training, and cut-film software depend on the brand’s authorization and the cooperation level. Those terms are TBD. We will not ask you to pay an unexplained fee before samples and terms are confirmed. Payment accounts are confirmed in writing and are TBD.",
+      "To evaluate a regional dealership efficiently, include your legal company name, the market or territory you currently serve, your target film categories (PPF, window tint, or both), and how you support local installation shops.",
+      "Territory scope, exclusivity eligibility, installer training, and cut-film software options depend on brand authorization and cooperation level. All commercial terms and official payment accounts are confirmed in writing after samples and scope are aligned.",
     ],
     links: [
       { href: "/contact/?intent=dealer", label: "Start a dealer inquiry" },
+      { href: "/brands/isf/", label: "ISF dealer info" },
+      { href: "/brands/nanolink/", label: "NANOLINK dealer info" },
       { href: "/wholesale/", label: "Wholesale policy" },
       { href: "/about/", label: "Who we are" },
     ],
@@ -237,20 +260,21 @@ export const docs = {
     eyebrow: "Solutions",
     title: "Supply programs for tint and restyling shops",
     description:
-      "Starter, full-vehicle PPF, and tint-plus-PPF supply programs for shops. SKU lists and labor references are TBD.",
-    lede: "Programs group the assortment by job so a shop is not buying one roll with no plan for the rest of the shelf. Starter SKUs and labor references are TBD.",
+      "Starter stock, full-vehicle PPF, and tint-plus-PPF wholesale supply programs for automotive shops. Configured per order by PanPan Auto.",
+    lede: "Structure your wholesale purchase around real bay jobs instead of one-off roll orders. We configure SKU combinations around your shop profile.",
     shot: "n90",
     crumbs: [home, { label: "Shop programs" }],
     paragraphs: [
-      "Starter: a base PPF roll, a core window-tint specification, and the direction of common install supplies. The exact list is TBD. It suits a new shop checking the brand and the process.",
-      "Full-vehicle PPF: material for a full body, a front clip, or high-wear panels. Usage estimates are TBD and are discussed per project.",
-      "Tint plus PPF: appearance protection and heat rejection across the same customer’s life with the shop, so a second visit is a planned reorder rather than a guess.",
+      "Starter assortment: combine a core clear gloss PPF roll, a primary nano-ceramic window-tint VLT line, and essential install supply guidance—tailored to new or expanding bays testing the assortment.",
+      "Full-vehicle PPF projects: match clear, matte, or color PPF roll quantities to full-body, front-clip, or high-impact panel demand, with roll consumption reviewed per vehicle mix.",
+      "Tint plus PPF bundling: pair paint protection and cabin heat rejection under one supply channel so shops can grow average ticket size and simplify repeat replenishment.",
     ],
     links: [
       { href: "/contact/?intent=starter", label: "Starter inquiry" },
       { href: "/contact/?intent=full-body", label: "Full-vehicle inquiry" },
       { href: "/products/ppf/", label: "PPF series" },
       { href: "/products/window-tint/", label: "Window tint" },
+      { href: "/installations/", label: "Shop installations" },
     ],
   },
   blog: {
@@ -258,17 +282,18 @@ export const docs = {
     eyebrow: "Guides",
     title: "Selection and installation notes",
     description:
-      "PanPan Auto buyer guides for PPF and window tint: wholesale quotes, landed cost, sample tests, VLT/TSER/IRR, and TPU PPF basics.",
-    lede: "Practical guides for installation shops and distributors buying paint protection film and window tint wholesale.",
+      "PanPan Auto buyer guides for PPF and window tint: wholesale quotes, landed cost, sample evaluation, VLT/TSER/IRR, and TPU PPF basics.",
+    lede: "Practical B2B guides for installation shops and distributors buying paint protection film and automotive window tint wholesale.",
     shot: "yu7Mountain",
     crumbs: [home, { label: "Guides" }],
     paragraphs: [
-      "Buyer guides for shops and distributors: how to request and compare wholesale PPF quotes, how to test a sample, how to read window tint specs, and what TPU PPF is. They avoid unpublished warranty years and thickness numbers.",
+      "Every guide below is written for working tint shops, detailing studios, and regional buyers: how to request and compare wholesale PPF quotes, evaluate samples in the bay, read window-tint optical reports, and separate TPU PPF from vinyl wrap.",
     ],
     links: [
       { href: "/blog/what-is-tpu-ppf/", label: "What is TPU PPF" },
       { href: "/blog/ppf-vs-vinyl-wrap/", label: "Color PPF vs vinyl wrap" },
       { href: "/products/ppf/", label: "PPF pillar" },
+      { href: "/products/window-tint/", label: "Window tint pillar" },
     ],
   },
   tpuGuide: {
@@ -283,7 +308,7 @@ export const docs = {
     paragraphs: [
       "Quick answer for shops: TPU is the film material, not a brand or a coating. A TPU PPF roll is usually a TPU base layer with an adhesive underneath and a top coat on the surface. The top coat decides gloss or matte finish, stain resistance, and whether light swirl marks fade with heat (often sold as self-healing). Whether a given SKU has a self-healing top coat is confirmed on its data sheet, not assumed.",
       "TPU vs PVC: PVC film costs less but is stiffer, harder to stretch around complex panels, and tends to yellow and harden sooner outdoors. TPU vs TPH: TPH is a PVC-based hybrid sold as a cheaper middle option; it does not have the same elasticity or recovery as TPU. TPU vs ceramic coating: a ceramic coating is a thin liquid-applied layer for gloss and easier washing. It does not stop stone chips. Many shops install PPF on high-impact panels and coat the rest.",
-      "What to ask a supplier before stocking TPU PPF: the base material stated in writing (TPU, not TPH), total thickness and test method, top-coat type, finish, roll width and length, the written warranty terms for that SKU, and installation guidance. Thickness, self-healing behavior, and warranty years for the ISF, NKODA, and NANOLINK lines PanPan Auto supplies are TBD on this site and are confirmed per quote.",
+      "What to ask a supplier before stocking TPU PPF: the base material stated in writing (TPU, not TPH), total thickness and test method, top-coat type, finish, roll width and length, the written warranty terms for that SKU, and installation guidance. Official data sheets and warranty terms for the ISF, NKODA, and NANOLINK lines PanPan Auto supplies are provided per quote.",
       "PanPan Auto wholesales TPU paint protection film to installation shops and distributors as an authorized multi-brand dealer, not as the factory. Send the finish, roll size, quantity, and delivery city to get a quote.",
     ],
     links: [
@@ -296,42 +321,178 @@ export const docs = {
   vinylGuide: {
     path: "/blog/ppf-vs-vinyl-wrap/",
     eyebrow: "Guide",
-    title: "Color PPF vs vinyl wrap",
+    title: "Color PPF vs. Vinyl Wrap: Shop Buyer Guide",
     description:
-      "How shops should separate colored paint protection film from a traditional vinyl color-change wrap. Warranty figures TBD.",
-    lede: "Color PPF is a protection film that also carries color. A vinyl wrap is primarily a color-change film. They are not interchangeable quotes.",
+      "Compare color TPU PPF and vinyl color-change wrap by base material, paint protection, finish options, and quoting workflow for automotive restyling shops.",
+    lede: "Color PPF is a polyurethane paint protection film designed to absorb stone chips and road abrasion while changing vehicle color. Vinyl wrap is a thinner PVC color-change film focused on styling variety and lower material cost rather than impact protection. Shops should quote them as distinct product tiers.",
     shot: "yu7Street",
     crumbs: [home, { href: "/blog/", label: "Guides" }, { label: "Color PPF vs vinyl wrap" }],
     paragraphs: [
-      "Choose color PPF when the job needs paint protection and a color. Choose vinyl when the brief is an appearance change and a PPF specification was not requested. Real-paint and diamond PPF lines are only offered if they are on the authorized PanPan assortment, which is confirmed per inquiry.",
-      "Do not borrow a warranty year from either category. Both are TBD here. This note is a Phase 1 draft; the last-reviewed date is TBD.",
+      "When a customer asks for a color change, separating vinyl wrap from color PPF protects both your bay schedule and your warranty exposure. Vinyl wrap is built primarily for visual transformation across wide color and texture libraries. Color PPF uses a TPU protective structure so customers who want a color change do not have to give up stone-chip resistance.",
+      "How shops position both lines: offer vinyl wrap when the brief is short-to-medium-term styling, commercial graphics, or specialty textures where rock-chip protection is not required. Recommend color PPF when the owner drives highway miles, owns a high-value finish, or explicitly asks for protective thickness plus color in one installation.",
+      "What to verify before quoting color PPF wholesale: confirm in writing that the base layer is TPU (not PVC or TPH), check roll dimensions and batch-to-batch color consistency, ask for sample swatches to inspect under bay lighting, and review the brand's written warranty exclusions. Never carry over warranty years or care claims from a vinyl catalog onto a color PPF quote.",
+      "PanPan Auto supplies authorized color PPF lines alongside clear and matte PPF as a multi-brand wholesale dealer (ISF, NKODA, NANOLINK). Share your target finishes and roll volume to confirm current authorized SKUs and sample availability.",
+    ],
+    table: {
+      heading: "Color PPF vs. vinyl wrap at a glance",
+      intro: "Qualitative comparison for shop proposals. Always confirm exact thickness, installation method, and warranty years on each brand's written data sheet.",
+      headers: ["Comparison factor", "Color PPF (TPU-based)", "Vinyl color-change wrap (PVC-based)"],
+      rows: [
+        ["Primary purpose", "Impact & scratch protection plus color change", "Visual restyling, color variety, and graphics"],
+        ["Typical base material", "Thermoplastic polyurethane (TPU) with protective top coat", "Cast or calendered polyvinyl chloride (PVC)"],
+        ["Stone-chip resistance", "Designed for highway stone-chip and abrasion defense", "Minimal impact defense; mainly light surface coverage"],
+        ["Color & texture range", "Focused gloss, satin, metallic, and specialty paint-like tones", "Broadest catalog including chrome, textured, and custom prints"],
+        ["Installation workflow", "Usually wet-apply or specialized PPF workflow depending on SKU", "Dry-apply with air-release channels"],
+        ["Best-fit customer job", "Owners wanting long-term paint defense with a color upgrade", "Style-focused restyling, leased cars, or budget color changes"],
+      ],
+    },
+    faqs: [
+      {
+        question: "Can color PPF replace both clear PPF and vinyl wrap in one installation?",
+        answer:
+          "Yes, when a customer wants stone-chip protection and a color change simultaneously, color PPF serves both roles in a single layer—provided the shop confirms the SKU is true TPU PPF and verifies the color swatch before ordering.",
+      },
+      {
+        question: "Should a detailing shop stock color PPF rolls or order per vehicle?",
+        answer:
+          "Most shops keep fast-moving clear gloss or matte PPF rolls in regular stock while ordering specialty color PPF rolls per confirmed customer deposit, keeping sample books on hand to close the sale first.",
+      },
+      {
+        question: "What documents should I ask a wholesale supplier for before quoting color PPF?",
+        answer:
+          "Request the written technical data sheet confirming TPU construction, roll width and length, installation guidance (wet vs. dry), batch matching notes, and the brand's official warranty terms for that SKU.",
+      },
     ],
     links: [
-      { href: "/products/ppf/color/", label: "Color PPF" },
+      { href: "/products/ppf/color/", label: "Color PPF series" },
       { href: "/blog/what-is-tpu-ppf/", label: "What is TPU PPF" },
-      { href: "/contact/", label: "Inquiry" },
+      { href: "/blog/clear-gloss-vs-matte-ppf/", label: "Clear gloss vs matte PPF" },
+      { href: "/contact/?intent=sample", label: "Request color PPF samples" },
+    ],
+  },
+  isf: {
+    path: "/brands/isf/",
+    eyebrow: "ISF Authorized Dealer",
+    title: "ISF PPF Wholesale & Authorized Dealer",
+    description:
+      "PanPan Auto is an authorized dealer for ISF paint protection film. Wholesale clear, matte, color, and TPU PPF rolls and samples for shops and distributors.",
+    lede: "PanPan Auto is an authorized multi-brand dealer with ISF as our featured paint protection film line. Installation shops and regional distributors can source ISF PPF wholesale, request evaluation samples, and discuss dealer supply directly through our trade team.",
+    shot: "su7Coast",
+    crumbs: [home, { href: "/products/", label: "Film" }, { label: "ISF PPF" }],
+    paragraphs: [
+      "Who this page is for: automotive tint shops, detailing studios, and regional film distributors looking for a verified wholesale channel for ISF paint protection film. PanPan Auto operates as an authorized B2B dealer and distributor—we are not the ISF factory website and do not run retail installation bays.",
+      "What ISF categories you can inquire about: clear gloss PPF, matte / satin PPF, color PPF, and TPU paint protection film series covered by our current written authorization. Exact series names, thickness specifications, roll sizes, and warranty documents are shared directly from official brand documentation upon quote.",
+      "How to start an ISF wholesale order: submit your company name, country, city, preferred PPF finishes, estimated first-order or monthly roll volume, and whether you want evaluation samples first. We reply with available SKUs, MOQ tiers, and shipping lane options.",
+    ],
+    faqs: [
+      {
+        question: "Is PanPan Auto the official ISF factory?",
+        answer:
+          "No. PanPan Auto (operated by PanPanTech) is an authorized multi-brand dealer and distributor representing ISF alongside NKODA and NANOLINK. We handle B2B wholesale quotes, samples, and trade fulfillment rather than factory manufacturing.",
+      },
+      {
+        question: "Can overseas tint and detailing shops order ISF PPF samples before a bulk order?",
+        answer:
+          "Yes. Trade buyers can request evaluation samples through our inquiry form. Sample availability, fees, freight terms, and whether sample charges credit toward a bulk order are confirmed in our quote reply.",
+      },
+      {
+        question: "How do I get official ISF PPF specifications, MOQ, and warranty terms?",
+        answer:
+          "Send your company details, destination market, and target film finishes (clear, matte, or color TPU PPF) via the wholesale inquiry form. We share the current authorized series sheet, official TDS, MOQ tiers, and shipping options in writing.",
+      },
+    ],
+    links: [
+      { href: "/contact/?intent=wholesale", label: "Request an ISF quote" },
+      { href: "/contact/?intent=sample", label: "Request ISF samples" },
+      { href: "/products/ppf/", label: "PPF series overview" },
+      { href: "/brands/nkoda/", label: "NKODA film dealer" },
+      { href: "/brands/nanolink/", label: "NANOLINK dealer" },
+      { href: "/dealers/apply/", label: "Dealer application" },
+    ],
+  },
+  nkoda: {
+    path: "/brands/nkoda/",
+    eyebrow: "NKODA Authorized Dealer",
+    title: "NKODA Auto Film & PPF Wholesale Dealer",
+    description:
+      "PanPan Auto is an authorized dealer for NKODA auto film. Request wholesale quotes, samples, and distributor terms for tint shops and regional dealers.",
+    lede: "PanPan Auto distributes NKODA automotive film as an authorized multi-brand dealer. Shops and regional buyers can inquire about wholesale NKODA PPF and window-film supply, samples, and consolidated multi-brand orders.",
+    shot: "yu7Aurora",
+    crumbs: [home, { href: "/products/", label: "Film" }, { label: "NKODA" }],
+    paragraphs: [
+      "Who this page is for: installation shops, restyling studios, and regional automotive film traders evaluating NKODA alongside ISF and NANOLINK under one wholesale partner. PanPan Auto is an authorized dealer and distributor, not the NKODA factory.",
+      "Why shops source through a multi-brand dealer: combining NKODA film with our broader PPF and window-tint assortment lets shops compare finishes, test samples before committing, and streamline international freight and replenishment.",
+      "How to request NKODA pricing and data sheets: send your company name, destination country, film category (PPF or window tint), roll width needs, and estimated volume. Available NKODA series, technical data sheets, MOQ, and lead times are confirmed in writing per quote.",
+    ],
+    faqs: [
+      {
+        question: "Is PanPan Auto the NKODA manufacturer?",
+        answer:
+          "No. PanPan Auto is an authorized multi-brand dealer and distributor operated by PanPanTech. We supply NKODA alongside ISF and NANOLINK to B2B shops and regional dealers.",
+      },
+      {
+        question: "Can I combine NKODA film with ISF or NANOLINK in one wholesale inquiry?",
+        answer:
+          "Yes. Because we operate as a multi-brand trade channel, you can request quotes or evaluation samples across NKODA, ISF, and NANOLINK in a single inquiry and compare options by landed cost and bay fit.",
+      },
+      {
+        question: "What details are needed for an NKODA wholesale quote?",
+        answer:
+          "Include your company name, role, country and city, target product type (clear/matte/color PPF or window tint), roll count, and whether you need samples first.",
+      },
+    ],
+    links: [
+      { href: "/contact/?intent=wholesale", label: "Request an NKODA quote" },
+      { href: "/brands/isf/", label: "ISF PPF dealer" },
+      { href: "/brands/nanolink/", label: "NANOLINK dealer" },
+      { href: "/products/window-tint/", label: "Window tint pillar" },
+      { href: "/wholesale/", label: "Wholesale policy" },
     ],
   },
   nanolink: {
     path: "/brands/nanolink/",
-    eyebrow: "NANOLINK",
-    title: "NANOLINK PPF dealer for shops and distributors",
+    eyebrow: "NANOLINK Authorized Dealer",
+    title: "NANOLINK PPF Dealer & Wholesale Supply",
     description:
-      "PanPan Auto is an authorized NANOLINK dealer and distributor. Wholesale NANOLINK paint protection film for installers and regional dealers.",
-    lede: "PanPan Auto is an authorized dealer and distributor of NANOLINK auto film. Installation shops and regional distributors can buy NANOLINK paint protection film wholesale from us, request samples, and ask about becoming a NANOLINK installer in their area.",
+      "Authorized NANOLINK auto film dealer for installation shops and distributors. Request wholesale NANOLINK PPF quotes, samples, and regional dealer info.",
+    lede: "PanPan Auto is an authorized dealer and distributor of NANOLINK auto film. Installation shops and regional distributors can source NANOLINK paint protection film wholesale from us, request samples, and ask about carrying NANOLINK film in their local market.",
     shot: "yu7Street",
     crumbs: [home, { href: "/products/", label: "Film" }, { label: "NANOLINK" }],
     paragraphs: [
-      "Who this page is for: tint and detailing shops looking for a NANOLINK PPF supplier, distributors comparing NANOLINK dealers, and buyers searching for where NANOLINK film is sold outside China. PanPan Auto sells to businesses. We do not install film for vehicle owners and we are not the NANOLINK factory.",
-      "Looking for a NANOLINK installer near you? PanPan Auto does not run retail bays. Send your city in an inquiry and we will tell you whether a partner shop we supply is in that area. Shops that want to offer NANOLINK film can apply as a trade buyer through the same form.",
-      "What we supply: NANOLINK paint protection film within the series our written authorization covers, alongside ISF and NKODA film. The exact NANOLINK series, finishes, roll sizes, thickness, and warranty terms are TBD on this page and are confirmed per quote from the brand's current documents.",
-      "How to order: send your company name, country, the NANOLINK series or finish you want, roll size, quantity, and delivery city. Samples, MOQ, lead time, and Incoterms are confirmed in the reply.",
+      "Who this page is for: tint and detailing shops looking for a NANOLINK PPF wholesale supplier, regional distributors comparing authorized NANOLINK dealers, and trade buyers sourcing NANOLINK film outside China. PanPan Auto sells B2B to businesses—we do not install film for vehicle owners and we are not the NANOLINK factory.",
+      "Searching for a NANOLINK installer or dealer near you? PanPan Auto does not operate retail installation bays. Send your city via the contact form and we will let you know if we supply a trade partner in that area. Independent shops that want to stock and install NANOLINK film can apply through the same inquiry form.",
+      "What we supply: NANOLINK paint protection film rolls within the series covered by our written authorization, alongside ISF and NKODA lines. Exact NANOLINK series names, finishes, roll dimensions, precut pattern or software support options, thickness data, and warranty terms are confirmed per quote from current brand documents.",
+      "How to order: share your company name, country, delivery city, desired NANOLINK finish or category, roll size, and estimated quantity. Samples, MOQ tiers, lead time, and Incoterms are confirmed directly in our reply.",
+    ],
+    faqs: [
+      {
+        question: "Where can installation shops buy NANOLINK PPF wholesale?",
+        answer:
+          "Installation shops, restyling studios, and regional distributors can order NANOLINK paint protection film wholesale through PanPan Auto, an authorized multi-brand dealer operated by PanPanTech. Submit your company and city on our inquiry page to receive current series availability and quote terms.",
+      },
+      {
+        question: "Does PanPan Auto offer NANOLINK precut PPF kits or bulk rolls?",
+        answer:
+          "Our primary supply is wholesale film rolls for professional shops and distributors. Whether precut PPF kits or cut-pattern software support are available for your market depends on the specific NANOLINK series and partnership level—mention precut needs in your inquiry so we can confirm current options.",
+      },
+      {
+        question: "How can my shop become a NANOLINK dealer or authorized installer?",
+        answer:
+          "Use our wholesale inquiry form with the dealer intent and include your legal company name, city, shop or distribution profile, and expected volume. We review territory coverage and explain the available onboarding path.",
+      },
+      {
+        question: "Can I test a NANOLINK PPF sample before placing a bulk order?",
+        answer:
+          "Yes. Trade buyers can request NANOLINK evaluation samples before committing to a bulk shipment. Sample pricing, shipping lanes, and any order credit terms are confirmed in writing when we reply.",
+      },
     ],
     links: [
       { href: "/contact/?intent=wholesale", label: "Request a NANOLINK quote" },
+      { href: "/contact/?intent=sample", label: "Request NANOLINK samples" },
       { href: "/dealers/apply/", label: "Dealer application" },
+      { href: "/brands/isf/", label: "ISF PPF dealer" },
+      { href: "/brands/nkoda/", label: "NKODA film dealer" },
       { href: "/products/ppf/", label: "PPF series" },
-      { href: "/about/", label: "About the authorization" },
     ],
   },
 } as const satisfies Record<string, Doc>;

@@ -28,10 +28,10 @@ const crumbs = [
 ];
 
 const steps = [
-  "Receipt — the inquiry is logged. Automatic reply copy is TBD.",
-  "Clarification — we check the company, the series, and the volume, and we may ask for a vehicle or a color card.",
-  "Quote or sample path — wholesale tier, whether a sample is available, and the fee rules (TBD).",
-  "Optional next step — if a dealership fits, we point you to the application outline or a written policy (TBD).",
+  "Receipt — your inquiry is logged with our wholesale team.",
+  "Clarification — we review your company, target series, and volume, and confirm any needed film or finish details.",
+  "Quote or sample path — we share wholesale tiers, sample availability, shipping lanes, and official data sheets in writing.",
+  "Dealer follow-up — if regional distribution fits your market, we walk through territory scope and onboarding terms together.",
 ];
 
 export default function ContactPage() {
@@ -97,7 +97,7 @@ export default function ContactPage() {
               ["Tint shop / color-change shop", "Needs a steady PPF and window-tint supply, plus a way to evaluate samples."],
               ["Restyling or detailing studio", "Needs a PPF plus tint combination, or a project quantity."],
               ["Regional distributor / trader", "Needs the assortment, MOQ, training, and the dealer application path."],
-              ["Multi-shop or group buying", "Needs one series story and one delivery conversation. Policy: TBD."],
+              ["Multi-shop or group buying", "Needs one consistent brand assortment and coordinated delivery terms confirmed per group."],
             ].map(([title, body]) => (
               <li key={title} className="rounded-2xl border border-line bg-white p-4">
                 <h3 className="font-semibold">{title}</h3>
@@ -126,7 +126,7 @@ export default function ContactPage() {
                 ))}
               </ol>
               <p className="mt-4 text-sm text-ink/70">
-                Target first response: <strong>TBD</strong>. The live commitment will replace this placeholder and match the footer.
+                Our wholesale team replies directly by email or phone after reviewing your series and destination details.
               </p>
               <Link href="/wholesale/" className="mt-3 inline-block text-sm font-semibold underline">
                 Read the policy first
@@ -134,31 +134,42 @@ export default function ContactPage() {
             </section>
             <section>
               <h2 className="text-2xl font-semibold text-navy-950">Other ways to reach us</h2>
-              <p className="mt-2 text-sm text-ink/70">The form is preferred. WeChat, the office address, and hours stay TBD.</p>
+              <p className="mt-2 text-sm text-ink/70">The form is preferred so your company, series, and destination stay together.</p>
               <table className="mt-4 w-full text-sm">
                 <caption className="sr-only">Contact channels</caption>
                 <tbody>
-                  {[
-                    ["Sales email", site.email, "Include the company name and the series in the subject."],
-                    ["Phone / WhatsApp", site.phoneDisplay, "Public business number, with country code."],
-                    ["WeChat", "TBD", "Optional for shops in China."],
-                    ["Office address", "TBD", "Published only if we show a public office."],
-                    ["Hours", "TBD", "Timezone will be stated with the hours."],
-                  ].map(([channel, value, note]) => (
-                    <tr key={channel} className="border-t border-line align-top">
-                      <th className="py-3 pr-3 text-left font-semibold">{channel}</th>
-                      <td className="py-3">
-                        {channel.startsWith("Phone") ? (
-                          <a className="font-semibold" href={`tel:${site.phoneTel}`}>{value}</a>
-                        ) : channel === "Sales email" ? (
-                          <a className="font-semibold" href={`mailto:${site.email}`}>{value}</a>
-                        ) : (
-                          <span className="font-semibold">{value}</span>
-                        )}
-                        <span className="mt-1 block text-xs text-ink/65">{note}</span>
-                      </td>
-                    </tr>
-                  ))}
+                  <tr className="border-t border-line align-top">
+                    <th className="py-3 pr-3 text-left font-semibold">Sales email</th>
+                    <td className="py-3">
+                      <a className="font-semibold underline decoration-brass/60 underline-offset-4" href={`mailto:${site.email}`}>
+                        {site.email}
+                      </a>
+                      <span className="mt-1 block text-xs text-ink/65">Include your company name, country, and target film series in the subject.</span>
+                    </td>
+                  </tr>
+                  <tr className="border-t border-line align-top">
+                    <th className="py-3 pr-3 text-left font-semibold">Phone</th>
+                    <td className="py-3">
+                      <a className="font-semibold underline decoration-brass/60 underline-offset-4" href={`tel:${site.phoneTel}`}>
+                        {site.phoneDisplay}
+                      </a>
+                      <span className="mt-1 block text-xs text-ink/65">Direct wholesale contact number (China, +86).</span>
+                    </td>
+                  </tr>
+                  <tr className="border-t border-line align-top">
+                    <th className="py-3 pr-3 text-left font-semibold">WhatsApp</th>
+                    <td className="py-3">
+                      <a
+                        className="font-semibold underline decoration-brass/60 underline-offset-4"
+                        href={site.whatsappUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Message {site.phoneDisplay}
+                      </a>
+                      <span className="mt-1 block text-xs text-ink/65">Fastest chat channel for overseas shops and distributors.</span>
+                    </td>
+                  </tr>
                 </tbody>
               </table>
             </section>
@@ -168,18 +179,22 @@ export default function ContactPage() {
         <section className="mt-14">
           <h2 className="text-2xl font-semibold text-navy-950">Before you inquire</h2>
           <ul className="mt-4 max-w-3xl list-disc space-y-2 pl-5 text-sm leading-6 text-ink/80">
-            <li>PanPan Auto is a multi-brand authorized dealer and distributor of auto film and parts (ISF, NKODA, NANOLINK). It is not a factory website.</li>
-            <li>Price, MOQ, warranty years, lead time, and Incoterms follow the official brand page and written confirmation. Placeholders on this site are TBD. They are not estimates.</li>
-            <li>We do not ask you to pay an unclear fee before samples and terms are confirmed. The receiving account is stated in writing and is TBD.</li>
-            <li>Territory exclusivity, training, and cut-film software depend on the brand authorization and the cooperation level (TBD).</li>
-            <li>Public phone: {site.phoneDisplay}. Sales email: <a className="font-semibold" href={`mailto:${site.email}`}>{site.email}</a>.</li>
+            <li>PanPan Auto is a multi-brand authorized dealer and distributor of auto film and selected parts (ISF, NKODA, NANOLINK). It is not a factory website.</li>
+            <li>Pricing, MOQ, warranty terms, lead times, and Incoterms follow official brand documentation and written wholesale confirmation.</li>
+            <li>We never ask for payment before samples, commercial terms, and official receiving details are confirmed in writing.</li>
+            <li>Territory scope, installer training, and cut-film software support depend on brand authorization and partnership level.</li>
+            <li>Public phone / WhatsApp: {site.phoneDisplay}. Sales email: <a className="font-semibold" href={`mailto:${site.email}`}>{site.email}</a>.</li>
           </ul>
           <p className="mt-3 text-sm">
             <Link className="underline" href="/about/">About</Link>
             {" · "}
             <Link className="underline" href="/wholesale/">Wholesale</Link>
             {" · "}
-            <Link className="underline" href="/products/ppf/">PPF</Link>
+            <Link className="underline" href="/brands/isf/">ISF dealer</Link>
+            {" · "}
+            <Link className="underline" href="/brands/nkoda/">NKODA dealer</Link>
+            {" · "}
+            <Link className="underline" href="/brands/nanolink/">NANOLINK dealer</Link>
           </p>
         </section>
 

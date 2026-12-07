@@ -113,7 +113,7 @@ export function InquiryForm({ initialIntent = "" }: { initialIntent?: string }) 
       <div className="rounded-2xl border border-line bg-white p-6" role="status">
         <h3 className="text-xl font-semibold text-navy-950">Inquiry received</h3>
         <p className="mt-3 text-sm leading-7 text-ink/80">
-          We have your inquiry. We will reply by email or phone. The target response time is TBD.
+          We have your inquiry and our wholesale team will review it and reply by email or phone.
           You can keep browsing the PPF series or the wholesale outline while you wait.
         </p>
         <div className="mt-5 flex flex-wrap gap-3">
@@ -219,7 +219,7 @@ export function InquiryForm({ initialIntent = "" }: { initialIntent?: string }) 
         <span>I agree that PanPan Auto may contact me about this inquiry. *</span>
       </label>
       <p className="mt-3 text-xs leading-5 text-ink/65">
-        We use this information only for this wholesale or partnership conversation. We do not sell it to unrelated third parties. Privacy policy URL: TBD.
+        We use this information only for your wholesale or dealer partnership inquiry and do not sell or share it with unrelated third parties.
       </p>
 
       <button

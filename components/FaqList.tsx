@@ -1,6 +1,6 @@
 export type FaqItem = { question: string; answer: string };
 
-export function FaqList({ items }: { items: FaqItem[] }) {
+export function FaqList({ items }: { items: readonly FaqItem[] }) {
   return (
     <div className="divide-y divide-line border-y border-line">
       {items.map((item) => (
@@ -20,7 +20,7 @@ export function FaqList({ items }: { items: FaqItem[] }) {
   );
 }
 
-export function faqJsonLd(items: FaqItem[]) {
+export function faqJsonLd(items: readonly FaqItem[]) {
   return {
     "@type": "FAQPage",
     mainEntity: items.map((item) => ({
