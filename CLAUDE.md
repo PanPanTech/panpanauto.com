@@ -45,7 +45,7 @@
 - 托管：**Cloudflare Pages**，项目名 `panpanauto`（`panpanauto.pages.dev`）；DNS 在阿里云
 - 部署：**手动** `npm run pages:build` + `npx wrangler pages deploy out --project-name=panpanauto`（需本机 `wrangler login`）。没有 GitHub Actions，也没有本地定时任务。部署前先 `git pull`，确认本地 = `origin/main`，否则会把旧版本推上线。
 - 线上地址：apex `https://panpanauto.com` 和 `https://www.panpanauto.com` 都返回 200；canonical、sitemap 统一指向 apex（`site.url`）。`functions/_middleware.ts` 把 www 和 panpanauto.pages.dev 单跳 301 到 apex（预览子域不跳）。
-- `sitemap.xml`、`robots.txt` 由 `app/sitemap.ts`、`app/robots.ts` 生成；sitemap 路径来自 `lib/docs.ts` + `content/blog/` + `/`、`/contact/`、`/installations/`（共 28 个网址，含 `/brands/isf/`、`/brands/nkoda/`、`/brands/nanolink/`）；`robots.txt` 禁止抓取 `/cdn-cgi/` 与 `/api/`
+- `sitemap.xml`、`robots.txt` 由 `app/sitemap.ts`、`app/robots.ts` 生成；sitemap 路径来自 `lib/docs.ts` + `content/blog/` + `/`、`/contact/`、`/installations/`（共 29 个网址，含 `/brands/isf/`、`/brands/nkoda/`、`/brands/nanolink/`）；`robots.txt` 禁止抓取 `/cdn-cgi/` 与 `/api/`
 - 施工视频组件 `components/ProcessVideo.tsx` 为点击播放门面（首屏只载入轻量封面图，点击后挂载 MP4），避免移动端冷启动下载数 MB 视频
 - GA4：`G-9CEF3BK5R2`（媒体资源 563330295，账号 PanPanTech 414295528），代码在 `components/GoogleAnalytics.tsx`
 - 询盘表单：`components/InquiryForm.tsx` → `POST /api/inquiry/`（Pages Function `functions/api/inquiry.ts`，校验和字段映射在 `lib/inquiry.ts`）。Function **服务器端**转发到 PanPanTech 统一询盘接口 `https://inquiry.panpantechnology.com/api/inquiries`（不带 Origin；写 Zoho CRM Leads + 飞书多维表格 + 飞书群通知，`lead_brand: "PanPan Auto"`、`market: "global"`），以统一接口返回 `ok: true` 判断成功，失败时给用户邮件 / 电话兜底提示。角色、城市、intent 没有统一字段，写进 `message` 开头。`INQUIRY_WEBHOOK_URL`（Pages secret，可选）只是**额外抄送**一份原始记录，失败不影响成功判断，不配也可以。统一接口说明见 `E:\桌面\海洋无人装备项目\表单询盘系统交接文档.md`。**不要向线上统一接口发测试询盘**（会进销售飞书群），实测由用户决定，测试数据名字用 `TEST ...` 方便删除。
