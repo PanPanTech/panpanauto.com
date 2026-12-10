@@ -241,7 +241,7 @@ export const installationCases: readonly InstallationCase[] = [
     id: "aito-graphic-suv",
     title: "AITO SUV with a black-and-silver graphic",
     summary:
-      "An AITO SUV with an irregular black-and-silver graphic on the hood and upper body. AITO lettering is on the spoiler. The graphic is not labeled as a film series. A close-up shows a thin curved line on the black panel. That outer-surface mark is the kind of everyday abrasion a protective film is specified to take, so the paint underneath is not the first surface to meet it. This photo does not show what is beneath the visible surface.",
+      "An AITO SUV with an irregular black-and-silver graphic on the hood and upper body. AITO lettering is on the spoiler. The graphic is not labeled as a film series. A close-up shows many fine diagonal scratches on the black panel beside the pillar. Those outer-surface scratches are the kind of everyday abrasion a protective film is specified to take, so the paint underneath is not the first surface to meet it. This photo does not show what is beneath the visible surface.",
     photos: [
       photo(
         "aito-front-angle.jpg",
@@ -269,12 +269,12 @@ export const installationCases: readonly InstallationCase[] = [
       ),
       photo(
         "aito-surface-mark.jpg",
-        2000,
-        1304,
+        1800,
+        1154,
         "AITO SUV",
-        "Close-up of a thin curved line on the black panel beside the wheel arch. Dust specks are also visible. The photo shows the outer surface only.",
-        "Close-up of a thin curved line on the glossy black panel of an AITO SUV, beside the wheel-arch trim, with dust specks on the surface.",
-        "Close-up of a thin curved line on the black panel beside the wheel arch. Dust specks are also visible. The photo shows the outer surface only.",
+        "Close-up of fine diagonal scratches on the black panel beside the pillar. Dust specks are also visible. The photo shows the outer surface only.",
+        "Close-up of many fine diagonal scratches on the glossy black panel of an AITO SUV, beside the pillar, with dust specks on the surface.",
+        "Close-up of fine diagonal scratches on the black panel beside the pillar. Dust specks are also visible. The photo shows the outer surface only.",
       ),
     ],
   },

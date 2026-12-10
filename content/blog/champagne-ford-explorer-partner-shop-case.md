@@ -1,6 +1,6 @@
 ---
 title: "Champagne Ford Explorer at a Partner Shop: A Finished-Vehicle Case"
-description: "See a champagne Ford Explorer photographed in a partner-shop bay, plus a close-up of a thin surface line on a patterned AITO. Use the views to discuss finished appearance and why a protective film is specified."
+description: "See a champagne Ford Explorer photographed in a partner-shop bay, plus a close-up of fine scratches on a patterned AITO. Use the views to discuss finished appearance and why a protective film is specified."
 slug: "champagne-ford-explorer-partner-shop-case"
 published: "2026-12-08"
 ---
@@ -27,15 +27,15 @@ The headlight close-up shows the lamp, the adjacent champagne panel and FORD LED
 
 ![Close view of the headlight on a champagne Ford Explorer, with FORD LED lettering visible in the lamp.](/installations/ford-explorer-headlight.jpg)
 
-## A surface line on a patterned AITO
+## Fine scratches on a patterned AITO
 
 A separate vehicle in the same partner-shop set is an AITO SUV with an irregular black-and-silver graphic. AITO lettering is visible on the spoiler. The graphic itself is not labeled as a film series, so this case does not call it paint protection film or vinyl.
 
-One close-up, cropped from the black panel beside the wheel-arch trim, shows a thin curved line on the outer surface. Dust specks are also visible. The line is the detail worth discussing. It is the kind of fine surface mark that everyday contact can leave on an outer layer. A protective film is specified so that this outer layer, rather than the paint, is the first surface to take that abrasion.
+One close-up, cropped from the black panel beside the pillar, shows many fine diagonal scratches on the outer surface. Dust specks are also visible. These scratches are the detail worth discussing. They are the kind of fine surface marks that everyday contact can leave on an outer layer. A protective film is specified so that this outer layer, rather than the paint, is the first surface to take that abrasion.
 
-![Close-up of a thin curved line on the glossy black panel of an AITO SUV, beside the wheel-arch trim, with dust specks on the surface.](/installations/aito-surface-mark.jpg)
+![Close-up of many fine diagonal scratches on the glossy black panel of an AITO SUV, beside the pillar, with dust specks on the surface.](/installations/aito-surface-mark.jpg)
 
-The photograph shows the visible outer surface only. It does not show whether the line sits in a film or in the paint, and it does not prove the condition underneath. Treat it as a prompt to ask for an intake photo, a film label and a later inspection of the same spot. That is how a shop turns a close-up into evidence, instead of reading a mark as a product claim.
+The photograph shows the visible outer surface only. It does not show whether the scratches sit in a film or in the paint, and it does not prove the condition underneath. Treat it as a prompt to ask for an intake photo, a film label and a later inspection of the same spot. That is how a shop turns a close-up into evidence, instead of reading a mark as a product claim.
 
 ![Black AITO SUV, front three-quarter view, with an irregular black-and-silver graphic on the hood.](/installations/aito-front-angle.jpg)
 
@@ -53,9 +53,9 @@ The photograph shows the visible outer surface only. It does not show whether th
 
 The photographs do not name a film brand, series or SKU. Ask for the roll label and the job record if you need to evaluate a specific film.
 
-### Does the curved line prove the paint was protected?
+### Do the fine scratches prove the paint was protected?
 
-No. The close-up shows a thin line on the visible outer surface. It does not show the layers beneath that surface. Use it to discuss why a protective outer layer is specified, and ask for records that connect the vehicle to a film.
+No. The close-up shows fine scratches on the visible outer surface. It does not show the layers beneath that surface. Use it to discuss why a protective outer layer is specified, and ask for records that connect the vehicle to a film.
 
 ### Is the black-and-silver graphic a color PPF or a vinyl wrap?
 
