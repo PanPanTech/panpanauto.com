@@ -10,7 +10,8 @@ export type Block =
   | { type: "h2" | "h3"; text: string; id: string }
   | { type: "p"; inlines: Inline[] }
   | { type: "ul"; items: Inline[][] }
-  | { type: "table"; head: Inline[][]; rows: Inline[][][] };
+  | { type: "table"; head: Inline[][]; rows: Inline[][][] }
+  | { type: "image"; src: string; alt: string; width: number; height: number };
 
 export type Post = {
   slug: string;
@@ -34,8 +35,24 @@ const order = [
   "ppf-sample-evaluation",
   "ppf-wholesale-landed-cost",
   "partner-shop-ppf-installation-case",
+  "champagne-ford-explorer-partner-shop-case",
 ];
 const PUBLISHED = "2026-11-24";
+
+function jpegSize(file: string): { width: number; height: number } {
+  const buf = fs.readFileSync(file);
+  let i = 2;
+  while (i < buf.length) {
+    if (buf[i] !== 0xff) break;
+    const marker = buf[i + 1];
+    const len = buf.readUInt16BE(i + 2);
+    if (marker >= 0xc0 && marker <= 0xc3) {
+      return { height: buf.readUInt16BE(i + 5), width: buf.readUInt16BE(i + 7) };
+    }
+    i += 2 + len;
+  }
+  throw new Error(`Could not read JPEG size: ${file}`);
+}
 
 function slugify(text: string) {
   return text
@@ -96,6 +113,15 @@ function parse(slug: string, raw: string): Post {
       blocks.push({ type: "table", head: cells(rows[0]), rows: body });
       continue;
     }
+    const image = /^!\[([^\]]*)\]\((\/[^)\s]+)\)\s*$/.exec(line.trim());
+    if (image) {
+      const src = image[2];
+      const file = path.join(process.cwd(), "public", src.replace(/^\//, ""));
+      const size = jpegSize(file);
+      blocks.push({ type: "image", src, alt: image[1], width: size.width, height: size.height });
+      i++;
+      continue;
+    }
     if (/^[-*] /.test(line)) {
       const items: Inline[][] = [];
       while (i < lines.length && /^[-*] /.test(lines[i])) items.push(parseInline(lines[i++].slice(2).trim()));
@@ -103,7 +129,7 @@ function parse(slug: string, raw: string): Post {
       continue;
     }
     const para: string[] = [];
-    while (i < lines.length && lines[i].trim() && !/^(#|\||[-*] )/.test(lines[i])) para.push(lines[i++].trim());
+    while (i < lines.length && lines[i].trim() && !/^(#|\||[-*] |!\[)/.test(lines[i])) para.push(lines[i++].trim());
     blocks.push({ type: "p", inlines: parseInline(para.join(" ")) });
   }
 
@@ -128,7 +154,7 @@ function parse(slug: string, raw: string): Post {
     path: `/blog/${slug}/`,
     title: meta.title ?? slug,
     description: meta.description ?? "",
-    published: PUBLISHED,
+    published: meta.published ?? PUBLISHED,
     summary: first ? plain(first.inlines) : "",
     blocks,
     faqs,

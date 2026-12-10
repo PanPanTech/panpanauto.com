@@ -114,6 +114,23 @@ export default async function BlogPostPage({ params }: Props) {
                     ))}
                   </ul>
                 );
+              case "image":
+                return (
+                  <figure key={index} className="overflow-hidden rounded-2xl border border-line bg-white p-3">
+                    <img
+                      src={block.src}
+                      alt={block.alt}
+                      width={block.width}
+                      height={block.height}
+                      loading="lazy"
+                      decoding="async"
+                      className="block h-auto w-full"
+                    />
+                    {block.alt ? (
+                      <figcaption className="mt-2 text-xs leading-relaxed text-navy-800/80">{block.alt}</figcaption>
+                    ) : null}
+                  </figure>
+                );
               case "table":
                 return (
                   <div key={index} className="overflow-x-auto">

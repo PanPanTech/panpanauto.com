@@ -195,6 +195,89 @@ export const installationCases: readonly InstallationCase[] = [
       ),
     ],
   },
+
+  {
+    id: "ford-explorer",
+    title: "Champagne Ford Explorer",
+    summary:
+      "Front three-quarter, side profile, and headlight views of a champagne Ford Explorer in the partner-shop bay. The hood leading edge reads EXPLORER. The film series is not labeled.",
+    photos: [
+      photo(
+        "ford-explorer-front-angle.jpg",
+        2000,
+        1125,
+        "Champagne Ford Explorer",
+        "Front three-quarter in the bay.",
+        "Champagne Ford Explorer, front three-quarter view, in a partner-shop bay. EXPLORER lettering is visible on the hood leading edge.",
+      ),
+      photo(
+        "ford-explorer-side.jpg",
+        2000,
+        1125,
+        "Champagne Ford Explorer",
+        "Side profile in the bay.",
+        "Champagne Ford Explorer in profile inside a partner-shop bay.",
+      ),
+      photo(
+        "ford-explorer-front-angle-right.jpg",
+        2000,
+        1125,
+        "Champagne Ford Explorer",
+        "Front three-quarter from the other side.",
+        "Champagne Ford Explorer, front three-quarter view from the opposite side, in a partner-shop bay.",
+      ),
+      photo(
+        "ford-explorer-headlight.jpg",
+        2000,
+        1125,
+        "Champagne Ford Explorer",
+        "Headlight close-up. FORD LED lettering is visible in the lamp.",
+        "Close view of the headlight on a champagne Ford Explorer, with FORD LED lettering visible in the lamp.",
+        "Headlight close-up. FORD LED lettering is visible in the lamp.",
+      ),
+    ],
+  },
+  {
+    id: "aito-graphic-suv",
+    title: "AITO SUV with a black-and-silver graphic",
+    summary:
+      "An AITO SUV with an irregular black-and-silver graphic on the hood and upper body. AITO lettering is on the spoiler. The graphic is not labeled as a film series. A close-up shows many fine diagonal scratches on the black panel beside the pillar. Those outer-surface scratches are the kind of everyday abrasion a protective film is specified to take, so the paint underneath is not the first surface to meet it. This photo does not show what is beneath the visible surface.",
+    photos: [
+      photo(
+        "aito-front-angle.jpg",
+        2000,
+        1125,
+        "AITO SUV",
+        "Front three-quarter, showing the black-and-silver graphic on the hood.",
+        "Black AITO SUV, front three-quarter view, with an irregular black-and-silver graphic on the hood.",
+      ),
+      photo(
+        "aito-rear-angle.jpg",
+        2000,
+        1125,
+        "AITO SUV",
+        "Rear three-quarter. AITO lettering is on the spoiler.",
+        "Black AITO SUV, rear three-quarter view, with an irregular black-and-silver graphic and AITO lettering on the spoiler.",
+      ),
+      photo(
+        "aito-hood-graphic.jpg",
+        2000,
+        1125,
+        "AITO SUV",
+        "Hood graphic, black and silver.",
+        "Top view of the hood on an AITO SUV, showing an irregular black-and-silver graphic.",
+      ),
+      photo(
+        "aito-surface-mark.jpg",
+        1800,
+        1154,
+        "AITO SUV",
+        "Close-up of fine diagonal scratches on the black panel beside the pillar. Dust specks are also visible. The photo shows the outer surface only.",
+        "Close-up of many fine diagonal scratches on the glossy black panel of an AITO SUV, beside the pillar, with dust specks on the surface.",
+        "Close-up of fine diagonal scratches on the black panel beside the pillar. Dust specks are also visible. The photo shows the outer surface only.",
+      ),
+    ],
+  },
 ];
 
 export function installationSrc(photo: InstallationPhoto) {
