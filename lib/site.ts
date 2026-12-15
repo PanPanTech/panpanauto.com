@@ -70,6 +70,10 @@ export const footerNav: { title: string; links: NavItem[] }[] = [
       { href: "/blog/ppf-sample-evaluation/", label: "How to evaluate a PPF sample" },
       { href: "/blog/ppf-wholesale-landed-cost/", label: "PPF landed cost guide" },
       { href: "/products/", label: "Product index" },
+      {
+        href: "/products/auto-accessories/dash-cam-sentry-radar-parking-monitor/",
+        label: "Sentry Radar dash cam parking monitor",
+      },
     ],
   },
 ];
