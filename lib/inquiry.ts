@@ -13,6 +13,7 @@ export const interests = [
   "TPU PPF",
   "Nano-ceramic window tint",
   "Photochromic window tint",
+  "Dash cam parking radar",
   "Wholesale partnership",
   "Samples",
   "Other",
@@ -41,6 +42,10 @@ export const intentPresets: Record<
   starter: {
     banner: "This inquiry is tagged as a starter shop program.",
     interests: ["Clear gloss PPF", "Nano-ceramic window tint"],
+  },
+  "parking-radar": {
+    banner: "This inquiry is tagged as a Sentry Radar dash cam parking monitor inquiry.",
+    interests: ["Dash cam parking radar"],
   },
   "full-body": {
     banner: "This inquiry is tagged as a full-vehicle PPF project.",
