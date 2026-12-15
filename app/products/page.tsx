@@ -19,10 +19,10 @@ export default function ProductsIndexPage() {
           <li className="overflow-hidden rounded-2xl border border-line bg-white">
             <Link href={sentryRadarHref} className="block bg-[#f5f6f8]">
               <img
-                src="/products/sentry-radar/sentry-radar-retail-box-real-photo.jpg"
-                alt="Sentry Radar retail box, real product photo"
-                width={1250}
-                height={1006}
+                src="/products/sentry-radar/sentry-radar-product-module.jpg"
+                alt="Sentry Radar dash cam parking monitor module"
+                width={630}
+                height={735}
                 loading="lazy"
                 decoding="async"
                 className="block h-auto w-full"
@@ -37,7 +37,7 @@ export default function ProductsIndexPage() {
               <p className="mt-2 text-sm leading-6 text-ink/75">
                 OBD-II powered radar module that wakes a dash cam when it detects motion. Wholesale inquiry only.
               </p>
-              <p className="mt-2 text-xs text-navy-800/70">Real product photo of the retail box.</p>
+              <p className="mt-2 text-xs text-navy-800/70">Sentry Radar dash cam parking monitor module.</p>
             </div>
           </li>
         </ul>

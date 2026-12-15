@@ -20,10 +20,10 @@ export const metadata: Metadata = {
     url: path,
     images: [
       {
-        url: "/products/sentry-radar/sentry-radar-retail-box-real-photo.jpg",
-        width: 1250,
-        height: 1006,
-        alt: "Sentry Radar retail box, real product photo",
+        url: "/products/sentry-radar/sentry-radar-product-module.jpg",
+        width: 630,
+        height: 735,
+        alt: "Sentry Radar dash cam parking monitor module",
       },
     ],
   },
@@ -111,7 +111,7 @@ const faqs: readonly FaqItem[] = [
   },
   {
     question: "How is it packaged?",
-    answer: "Retail packaging is shown in the product photo. Outer carton details and carton quantities are confirmed in writing on inquiry.",
+    answer: "Packaging, outer carton details, and carton quantities are confirmed in writing on inquiry.",
   },
   {
     question: "Which dash cams does it work with?",
@@ -157,16 +157,16 @@ export default function SentryRadarPage() {
           </div>
           <figure className="overflow-hidden rounded-2xl border border-line bg-white">
             <img
-              src="/products/sentry-radar/sentry-radar-retail-box-real-photo.jpg"
-              alt="Sentry Radar retail box showing the radar module with its red LED voltage display"
-              width={1250}
-              height={1006}
+              src="/products/sentry-radar/sentry-radar-product-module.jpg"
+              alt="Sentry Radar dash cam parking monitor module with red LED voltage display"
+              width={630}
+              height={735}
               fetchPriority="high"
               decoding="async"
               className="block h-auto w-full"
             />
             <figcaption className="px-4 py-2 text-xs leading-relaxed text-navy-800/80">
-              Real photo of the Sentry Radar retail box.
+              Sentry Radar dash cam parking monitor module.
             </figcaption>
           </figure>
         </div>
