@@ -29,6 +29,8 @@ const SITE_ORIGIN = /^https?:\/\/(www\.)?panpanauto\.com/;
 
 // Publish order follows the 8-week schedule (PanPan Auto 网站优化与博客排期.xlsx).
 const order = [
+  "clear-gloss-tpu-ppf-wholesale-buying-guide",
+  "photochromic-sunroof-window-tint-wholesale-guide",
   "wholesale-ppf-quote-checklist",
   "clear-gloss-vs-matte-ppf",
   "window-tint-vlt-tser-irr",

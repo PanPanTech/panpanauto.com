@@ -53,19 +53,39 @@ export const docs = {
   clear: {
     path: "/products/ppf/clear/",
     eyebrow: "Clear gloss PPF",
-    title: "Clear gloss PPF",
+    title: "Clear Gloss TPU PPF Wholesale for Auto Shops",
     description:
-      "Clear gloss paint protection film for automotive shop base stock. Request official TDS, roll sizes, and wholesale pricing from PanPan Auto.",
-    lede: "Clear gloss paint protection film is the core shelf line for most tint and detailing shops: paint protection without altering factory color.",
+      "Wholesale clear gloss transparent TPU paint protection film for tint and detailing shops. Authorized ISF, NKODA, and NANOLINK dealer — request samples.",
+    lede: "Clear gloss transparent TPU paint protection film is the core shelf line for tint and detailing shops: high-clarity stone-chip protection without altering factory paint.",
     shot: "su7Coast",
     crumbs: [home, { href: "/products/ppf/", label: "PPF" }, { label: "Clear gloss" }],
     paragraphs: [
-      "Clear gloss PPF covers front-clip packages, high-wear panels, and full-body installations. Available series names, roll widths, and official technical data sheets for ISF, NKODA, and NANOLINK lines in our authorized assortment are provided with your wholesale quote.",
+      "Clear gloss PPF anchors most shop inventory across front-clip packages, high-wear panels, and full-body wraps. Buyers comparing wholesale transparent PPF lines should confirm true TPU base construction, top-coat stain resistance, optical clarity, and consistent adhesive tack before committing to bulk rolls.",
+      "PanPan Auto supplies clear gloss PPF from ISF, NKODA, and NANOLINK as an authorized multi-brand dealer—not a factory site. Available series names, roll widths, and official technical data sheets are provided in writing with your wholesale quote.",
     ],
     showSpecs: true,
+    faqs: [
+      {
+        question: "How do shops verify that a clear gloss PPF roll is true TPU?",
+        answer:
+          "Ask for the written technical data sheet naming thermoplastic polyurethane (TPU) as the base substrate, then run a hands-on bay sample test checking stretch recovery, clarity on dark paint, adhesive behavior, and edge tack before placing a bulk order.",
+      },
+      {
+        question: "Which brands of clear gloss PPF does PanPan Auto wholesale?",
+        answer:
+          "PanPan Auto is an authorized multi-brand dealer supplying ISF (featured PPF brand), NKODA, and NANOLINK paint protection film within our written brand authorization. Exact stocked SKUs and roll widths are confirmed per inquiry.",
+      },
+      {
+        question: "Can my shop order a clear gloss PPF sample roll before bulk replenishment?",
+        answer:
+          "Yes. Select Samples on our inquiry form and include your country, city, and preferred finish. We reply with sample availability, freight options, and wholesale MOQ tiers.",
+      },
+    ],
     links: [
+      { href: "/blog/clear-gloss-tpu-ppf-wholesale-buying-guide/", label: "Clear gloss TPU sourcing guide" },
       { href: "/products/ppf/tpu/", label: "TPU material notes" },
-      { href: "/products/ppf/matte/", label: "Matte / satin" },
+      { href: "/brands/isf/", label: "ISF PPF dealer" },
+      { href: "/brands/nanolink/", label: "NANOLINK dealer" },
       { href: "/blog/clear-gloss-vs-matte-ppf/", label: "Clear gloss vs matte guide" },
       { href: "/contact/?intent=sample", label: "Ask for a sample" },
     ],
@@ -112,22 +132,41 @@ export const docs = {
   tpu: {
     path: "/products/ppf/tpu/",
     eyebrow: "TPU PPF",
-    title: "TPU paint protection film",
+    title: "TPU Paint Protection Film Wholesale Dealer",
     description:
-      "TPU paint protection film wholesale selection guide for shops. PanPan Auto is an authorized multi-brand dealer for ISF, NKODA, and NANOLINK.",
-    lede: "Thermoplastic polyurethane (TPU) is the core base material behind modern automotive paint protection film. Request verified brand TDS before stocking.",
+      "Source wholesale TPU paint protection film rolls from an authorized ISF, NKODA, and NANOLINK dealer. Request official TDS, sample rolls, and MOQ tiers.",
+    lede: "Thermoplastic polyurethane (TPU) is the elastic base material behind professional paint protection film. Source authorized TPU PPF rolls with written TDS verification.",
     shot: "yu7Aurora",
     crumbs: [home, { href: "/products/ppf/", label: "PPF" }, { label: "TPU PPF" }],
     paragraphs: [
-      "TPU film offers higher elasticity, curve conformability, and outdoor durability than PVC or TPH alternatives. Before stocking a line, shops should confirm the written base material, total thickness, top-coat properties, and warranty scope directly on the brand's data sheet.",
-      "PanPan Auto introduces the ISF, NKODA, and NANOLINK TPU series we are authorized to distribute. We operate as a trade dealer and distributor rather than the factory, and share official product specifications with each quote.",
+      "TPU film delivers stronger impact absorption, curve conformability, and outdoor yellowing resistance than PVC or TPH alternatives. Before stocking any TPU line, shops and distributors should confirm the written base polymer, total thickness test method, top-coat behavior, and warranty terms directly from the brand's data sheet.",
+      "PanPan Auto distributes authorized ISF, NKODA, and NANOLINK TPU paint protection film lines to installation shops and regional dealers worldwide. We operate as an authorized multi-brand dealer rather than the factory, and provide verified product sheets with every quote.",
     ],
     showSpecs: true,
+    faqs: [
+      {
+        question: "Why do professional shops choose TPU PPF over TPH or PVC?",
+        answer:
+          "TPU is genuinely elastic polyurethane that conforms cleanly around tight bumper curves and resists premature hardening and yellowing outdoors, whereas PVC and PVC-based TPH hybrids are stiffer and age faster.",
+      },
+      {
+        question: "Can I compare TPU PPF options across ISF, NKODA, and NANOLINK?",
+        answer:
+          "Yes. Share your target finish (clear gloss, matte, or color), roll dimensions, estimated monthly volume, and destination city so we can match authorized SKUs and provide official data sheets.",
+      },
+      {
+        question: "What information speeds up a wholesale TPU PPF quote?",
+        answer:
+          "Include your company name, buyer role, destination country and city, desired finish and roll size, first-order quantity, and whether you want bay evaluation samples first.",
+      },
+    ],
     links: [
-      { href: "/blog/what-is-tpu-ppf/", label: "What is TPU PPF" },
+      { href: "/blog/what-is-tpu-ppf/", label: "What is TPU PPF?" },
+      { href: "/blog/clear-gloss-tpu-ppf-wholesale-buying-guide/", label: "Clear gloss TPU sourcing guide" },
       { href: "/blog/ppf-sample-evaluation/", label: "How to evaluate a PPF sample" },
-      { href: "/products/ppf/clear/", label: "Clear gloss" },
-      { href: "/contact/", label: "Inquiry" },
+      { href: "/brands/isf/", label: "ISF PPF dealer" },
+      { href: "/products/ppf/clear/", label: "Clear gloss PPF" },
+      { href: "/contact/?intent=wholesale", label: "Request a quote" },
     ],
   },
   tint: {
@@ -173,18 +212,54 @@ export const docs = {
   photochromic: {
     path: "/products/window-tint/photochromic/",
     eyebrow: "Photochromic",
-    title: "Photochromic window tint",
+    title: "Photochromic Window & Sunroof Tint Wholesale",
     description:
-      "Wholesale photochromic automotive window tint for specialty glass projects. Confirm availability, specs, and sample rules via PanPan Auto.",
-    lede: "Photochromic window film is a specialty series that shifts tint level in response to UV exposure. Confirm suitability and specs per project.",
+      "Wholesale photochromic car roof, panoramic sunroof, and cabin window tint for automotive shops. Request official UV transition data, TDS, and samples.",
+    lede: "Photochromic automotive window and panoramic sunroof tint adapts its shade under UV sunlight—giving shops a high-value specialty glass option for EV glass roofs and cabin windows.",
     shot: "yu7Dusk",
     crumbs: [home, { href: "/products/window-tint/", label: "Window tint" }, { label: "Photochromic" }],
     paragraphs: [
-      "Use the inquiry form to confirm current availability in our authorized assortment, recommended glass positions, activation range, service-life documentation, and sample order terms.",
+      "Demand for photochromic car roof and sunroof tint has grown rapidly alongside large panoramic glass roofs on EVs and SUVs. Under UV exposure, the film shifts from a lighter interior-friendly shade to a darker glare-reducing tint, then lightens again in low-UV or nighttime conditions.",
+      "Because photochromic film behavior depends heavily on glass construction, factory UV coatings, and regional climate, trade buyers should confirm recommended glass positions (panoramic sunroof, side glass, or windshield), official light/dark VLT range, TSER/IRR test conditions, and service-life warranty directly from the brand's data sheet.",
+      "PanPan Auto supplies specialty photochromic tint within our authorized multi-brand trade assortment. Submit your destination market, target glass applications, and sample or roll volume to receive current availability and official specifications.",
     ],
+    table: {
+      heading: "Photochromic tint vs. nano-ceramic tint for sunroof & cabin glass",
+      intro: "Qualitative positioning for automotive tint shops. Confirm exact VLT range, IRR waveband, glass thermal suitability, and warranty in writing on the official TDS.",
+      headers: ["Evaluation factor", "Photochromic window / sunroof tint", "Fixed-VLT nano-ceramic tint"],
+      rows: [
+        ["Shade behavior", "Dynamically darkens in UV sunlight and lightens at night or indoors", "Fixed VLT shade regardless of outdoor UV intensity"],
+        ["Common shop application", "Panoramic glass roofs, sunroofs, and specialty daylight-to-night upgrades", "Full-vehicle side, rear, and windshield heat-rejection packages"],
+        ["Key technical check", "Light-to-dark VLT range, activation speed, glass UV compatibility, service life", "VLT steps, TSER, IRR waveband, and clarity / low haze"],
+        ["Inventory strategy", "Specialty upsell stocked alongside core ceramic lines or ordered by project", "Core daily-moving shelf stock across multiple VLT levels"],
+      ],
+    },
     showSpecs: true,
+    faqs: [
+      {
+        question: "Can photochromic tint be installed on panoramic sunroofs and car roof glass?",
+        answer:
+          "Panoramic roofs and sunroofs are one of the most common applications for photochromic automotive film. However, installers should verify the specific SKU's glass-compatibility and thermal-absorption guidance on the brand TDS—especially for factory-tinted or laminated EV roof glass.",
+      },
+      {
+        question: "Does factory UV-blocking glass affect how photochromic film darkens?",
+        answer:
+          "Yes. Because photochromic film responds primarily to UV wavelengths, glass with heavy factory UV filtering can limit activation if installed on the interior side. Always test a sample on the target vehicle glass before quoting.",
+      },
+      {
+        question: "What specs should distributors request before ordering photochromic tint wholesale?",
+        answer:
+          "Ask for the official light-state and dark-state VLT range, TSER and IRR figures with test wavebands, recommended glass positions, roll width and length, and written service-life or warranty terms.",
+      },
+      {
+        question: "How can I request a photochromic sunroof tint sample or wholesale quote?",
+        answer:
+          "Submit your company name, country, target glass applications (sunroof or cabin windows), and estimated roll count via our inquiry form. We reply with current authorized availability, sample terms, and shipping options.",
+      },
+    ],
     links: [
-      { href: "/products/window-tint/nano-ceramic/", label: "Nano-ceramic" },
+      { href: "/blog/photochromic-sunroof-window-tint-wholesale-guide/", label: "Photochromic sunroof wholesale guide" },
+      { href: "/products/window-tint/nano-ceramic/", label: "Nano-ceramic tint" },
       { href: "/blog/window-tint-vlt-tser-irr/", label: "VLT, TSER & IRR guide" },
       { href: "/contact/?intent=sample", label: "Sample request" },
     ],
@@ -299,21 +374,57 @@ export const docs = {
   tpuGuide: {
     path: "/blog/what-is-tpu-ppf/",
     eyebrow: "Guide",
-    title: "What is TPU PPF? Paint protection film explained",
+    title: "What Is TPU PPF? Film Comparison & Shop Buyer Guide",
     description:
-      "TPU PPF is paint protection film made of thermoplastic polyurethane. How it differs from PVC, TPH, and ceramic coating, and what shops should check.",
-    lede: "TPU PPF is paint protection film made from thermoplastic polyurethane: an elastic, clear or colored layer bonded over car paint to absorb stone chips, light scratches, and road abrasion. TPU stretches around curves and recovers its shape, which is why current premium PPF lines use it instead of PVC.",
+      "TPU PPF is thermoplastic polyurethane paint protection film. Compare TPU vs TPH, PVC, and ceramic coating, plus the wholesale TDS checklist for shops.",
+    lede: "TPU PPF is paint protection film made from thermoplastic polyurethane: an elastic, clear or colored layer bonded over automotive paint to absorb stone chips, light scratches, and road abrasion. Because TPU stretches around curves and recovers its shape, professional detailing shops stock it instead of stiff PVC or TPH films.",
     shot: "su7Coast",
     crumbs: [home, { href: "/blog/", label: "Guides" }, { label: "What is TPU PPF" }],
     paragraphs: [
-      "Quick answer for shops: TPU is the film material, not a brand or a coating. A TPU PPF roll is usually a TPU base layer with an adhesive underneath and a top coat on the surface. The top coat decides gloss or matte finish, stain resistance, and whether light swirl marks fade with heat (often sold as self-healing). Whether a given SKU has a self-healing top coat is confirmed on its data sheet, not assumed.",
-      "TPU vs PVC: PVC film costs less but is stiffer, harder to stretch around complex panels, and tends to yellow and harden sooner outdoors. TPU vs TPH: TPH is a PVC-based hybrid sold as a cheaper middle option; it does not have the same elasticity or recovery as TPU. TPU vs ceramic coating: a ceramic coating is a thin liquid-applied layer for gloss and easier washing. It does not stop stone chips. Many shops install PPF on high-impact panels and coat the rest.",
-      "What to ask a supplier before stocking TPU PPF: the base material stated in writing (TPU, not TPH), total thickness and test method, top-coat type, finish, roll width and length, the written warranty terms for that SKU, and installation guidance. Official data sheets and warranty terms for the ISF, NKODA, and NANOLINK lines PanPan Auto supplies are provided per quote.",
-      "PanPan Auto wholesales TPU paint protection film to installation shops and distributors as an authorized multi-brand dealer, not as the factory. Send the finish, roll size, quantity, and delivery city to get a quote.",
+      "Quick answer for shops and buyers: TPU refers to the base film polymer, not a brand name or liquid coating. A standard TPU PPF roll combines three functional layers—a pressure-sensitive adhesive, an elastic TPU core, and a protective surface top coat. The top coat controls gloss or matte appearance, stain resistance, and heat-activated swirl recovery (often marketed as self-healing). Always verify self-healing claims on the official data sheet for the exact SKU.",
+      "Why the base polymer matters in the bay: PVC paint films cost less per roll but are stiffer, harder to stretch over complex bumpers, and prone to yellowing and cracking outdoors. TPH is a modified PVC hybrid positioned in the middle; it still lacks true polyurethane elasticity and long-term recovery. Ceramic coating is a separate category altogether—a thin liquid layer for gloss and wash ease that cannot absorb highway gravel impacts.",
+      "What to ask a wholesale supplier before stocking TPU PPF: confirm the base polymer in writing (true TPU, not TPH), request total thickness and measurement method, verify top-coat type and finish, check roll width and length, and review written warranty exclusions for your climate. Official data sheets and warranty terms for the ISF, NKODA, and NANOLINK lines PanPan Auto supplies are provided per quote.",
+      "PanPan Auto wholesales TPU paint protection film to installation shops and regional distributors as an authorized multi-brand dealer, not as the factory. Share your target finish, roll size, quantity, and delivery city to request samples or a comparable quote.",
+    ],
+    table: {
+      heading: "TPU PPF vs. TPH, PVC, and ceramic coating",
+      intro: "Qualitative material comparison for shop proposals and supplier screening. Exact thickness, top-coat performance, and warranty years must be verified on each product's written TDS.",
+      headers: ["Comparison factor", "TPU PPF", "TPH film (PVC hybrid)", "PVC film", "Ceramic coating"],
+      rows: [
+        ["Base chemistry", "Thermoplastic polyurethane (elastic polymer)", "Modified PVC hybrid", "Polyvinyl chloride", "Liquid SiO2 / polymer coating"],
+        ["Stone-chip protection", "High — engineered to absorb gravel & road impact", "Moderate to low depending on formulation", "Low — rigid surface chips or cracks easily", "None — thin chemical layer only"],
+        ["Stretch & conformability", "High elasticity with clean recovery on curves", "Lower stretch and weaker recovery than TPU", "Stiff; prone to lifting on tight recesses", "Not a film; liquid application"],
+        ["Outdoor aging & yellowing", "Strongest UV and weather stability among film tiers", "Faster yellowing and hardening than true TPU", "Highest risk of yellowing and brittle removal", "Chemical wear over time; no film yellowing"],
+        ["Typical shop positioning", "Core professional paint-protection line", "Budget short-term entry alternative", "Economy coverage or graphic/vinyl roles", "Gloss & wash-ease add-on (often over PPF)"],
+      ],
+    },
+    faqs: [
+      {
+        question: "What does TPU stand for in paint protection film?",
+        answer:
+          "TPU stands for thermoplastic polyurethane—an elastic, impact-absorbing polymer used as the base layer of modern automotive paint protection film to defend factory paint against stone chips, scratches, and road debris.",
+      },
+      {
+        question: "How can a shop tell the difference between true TPU PPF and TPH?",
+        answer:
+          "Start by requiring the supplier to state TPU (not TPH or PVC) on the written technical data sheet, then test a physical sample in the bay for smooth elongation, elastic snap-back recovery, optical clarity, and adhesive cleanliness during repositioning.",
+      },
+      {
+        question: "Does TPU PPF replace ceramic coating?",
+        answer:
+          "No, they serve different roles. TPU PPF provides physical impact protection against stone chips and abrasion, while ceramic coating adds chemical stain resistance and easier washing. Many shops install TPU PPF on high-impact areas and apply ceramic coating on top or across remaining panels.",
+      },
+      {
+        question: "What specs should I check before ordering TPU PPF wholesale?",
+        answer:
+          "Confirm the base substrate (TPU), total thickness and test standard, top-coat finish (gloss, matte, or color), roll width and length, batch consistency, installation guidance, and the brand's written warranty terms for your market.",
+      },
     ],
     links: [
-      { href: "/products/ppf/tpu/", label: "TPU series" },
-      { href: "/blog/clear-gloss-vs-matte-ppf/", label: "Clear gloss vs matte PPF" },
+      { href: "/products/ppf/tpu/", label: "TPU PPF series" },
+      { href: "/blog/clear-gloss-tpu-ppf-wholesale-buying-guide/", label: "Clear gloss TPU sourcing guide" },
+      { href: "/brands/isf/", label: "ISF PPF dealer" },
+      { href: "/brands/nanolink/", label: "NANOLINK dealer" },
       { href: "/blog/wholesale-ppf-quote-checklist/", label: "Wholesale quote checklist" },
       { href: "/contact/?intent=wholesale", label: "Request a quote" },
     ],
